@@ -1,0 +1,641 @@
+body {
+    background-color: #121314;
+    margin: 0;
+    padding: 0;
+}
+
+
+/* =======================================
+                   HEADER
+   ======================================= */              
+
+header {
+    width: 100%;
+    background-color: #202122;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+.conteneur_menu {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    width: 100%;
+    background-color: #202122;
+}
+
+/* Première ligne */
+.ligne_logo {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    width: 100%;
+}
+
+.logo_cerf {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-left: 15px;
+    margin-top: 15px;
+
+}
+
+.logo-langage-programmation {
+    width: 80px;
+    height: 80px;
+    border-radius: 0%;
+    object-fit: cover;
+    margin-left: auto;
+    margin-top: 15px;
+    margin-right: 30px;
+}
+
+/* Ligne séparatrice */
+.separateur_menu {
+    width: 100%;
+    border: none;
+    border-top: 1px solid #ccc;
+    margin: 0;
+    margin-top: 20px;
+}
+
+/* Deuxième ligne */
+.navigation {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 30px;
+    width: 100%;
+    padding: 10px 10px;
+
+    border-bottom: 1px solid #ccc;
+}
+
+.liens_menu {
+    color: white;
+    font-size: 18px;
+    font-family: Arial, sans-serif;
+    text-decoration: none;
+    padding-right: 10px;
+    margin-left: 10px;
+}
+
+.liens_menu:visited {
+    color: white;
+}
+
+.liens_menu:hover {
+    color: grey;
+}
+
+/* Conteneur du menu déroulant */
+.menu_deroulant {
+    position: relative;
+}
+
+/* Liste déroulante */
+.sous_menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: #202122;
+    min-width: 150px;
+    z-index: 100;
+    padding-top: 10px;
+
+}
+
+/* Apparition au survol */
+.menu_deroulant:hover .sous_menu {
+    display: block;
+}
+
+.sous_menu_deroulant {
+    position: relative;
+    background-color: #202122;
+}
+
+.sous_sous_menu {
+    display: none;
+    position: absolute;
+    top: 0;
+    left: 100%;
+    background-color: #202122;
+    min-width: 180px;
+    z-index: 101;
+}
+
+.sous_menu_deroulant:hover > .sous_sous_menu {
+    display: block;
+}
+
+/* Liens de la liste */
+.sous_menu a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 10px;
+}
+
+
+/* Effet au survol des liens */
+.sous_menu a:hover {
+    background-color: grey;
+}
+
+
+.conteneur_menu_2 {
+    display: flex;
+    align-items: flex-end;
+    gap: 15px;
+    flex-direction: row;
+    background-color: #202122;
+}
+
+
+
+
+ul li::marker {
+    color: white;
+}
+
+h1 {
+    color: white;
+    font-size: 30px;
+    font-family: Arial, sans-serif;
+    text-decoration: none;
+    padding-left: 30px;
+    text-align: center;
+    margin-top: 35px;
+
+}
+
+h2, caption {
+    color: white;
+    font-size: 18px;
+    font-family: Arial, sans-serif;
+    text-decoration: none;
+    padding-right: 10px;
+    padding-top: 30px;
+}
+
+caption {
+    text-align: left;
+    font-weight: bold;
+    font-size: 20px;
+    padding-bottom: 10px;
+}
+
+
+table {
+    width: 98%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    color: white;
+    margin-left: 12px;
+    margin-bottom: 20px;
+}
+
+td, th {
+    border: 1px solid white;
+    padding: 8px;
+    text-align: center;
+}
+
+.cellule_td_aligne_gauche {
+    text-align: left;
+    padding-left: 30px;
+}
+
+
+.balise_nav {
+    color: white;
+    text-decoration: none;
+}
+
+.balise_nav:visited {
+    color: white;
+}
+
+
+
+
+
+/* =======================================
+        CODE PRÉ-FABRIQUÉ CSS
+   ======================================= */
+
+
+.angle-rectangle {
+
+    position: relative;    /* Nécessaire pour le positionnement du pseudo-élément */
+    color: white;    /* Couleur du texte en blanc */
+    padding: 10px 20px 10px 20px;    /* Ajoute un peu d'espace à l'intérieur du conteneur */
+
+    clip-path: polygon(    /* Définition des coins avec clip-path */
+                12px 0,    /* coin supérieur gauche */
+                100% 0,    /* coin supérieur droit */
+                calc(100% - 12px) 100%,    /* coin inférieur droit */
+                0 100%    /* coin inférieur gauche */
+                );
+
+    isolation: isolate;    /* Permet de créer un contexte d'isolation pour le clip-path */
+}
+
+
+.angle-rectangle::before { /* Pseudo-élément pour créer un effet de bordure */
+    content: ""; /* Nécessaire pour afficher le pseudo-élément */
+    position: absolute; /* Positionnement absolu par rapport à l'élément parent */
+    inset: 1px; /* Positionne le pseudo-élément à l'intérieur du conteneur avec un décalage de 1px */
+    background-color: #202122; /* Couleur de fond*/
+
+    clip-path: polygon(
+        12px 0,
+        100% 0,
+        calc(100% - 12px) 100%,
+        0 100%
+    );
+
+    z-index: -1; /* Place le pseudo-élément derrière le contenu du conteneur */
+}
+
+.angle-rectangle-sans-bordure { 
+    background-color: #202122; /* Couleur de fond*/
+    color: white; /* Couleur du texte en blanc */
+    padding: 10px 20px 10px 20px; /* Ajoute un peu d'espace à l'intérieur du conteneur */
+
+    clip-path: polygon( /* Définition des coins arrondis avec clip-path */
+        12px 0, /* coin supérieur gauche */
+        100% 0, /* coin supérieur droit */
+        calc(100% - 12px) 100%, /* coin inférieur droit */
+        0 100% /* coin inférieur gauche */
+    );
+}
+
+.angle-rectangle-sans-a {
+    padding: 10px 20px 10px 20px; /* Ajoute un peu d'espace à l'intérieur du conteneur */
+}
+
+.paragraphe-margin-left {
+    margin-left: 20px;
+}
+
+.paragraphe-margin-top {
+    margin-top: 50px;
+}
+
+
+/* =======================================
+                COURS CSS
+   ======================================= */
+
+
+.conteneur_lien_cours {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 40px;
+    align-items: center;
+    margin-top: 40px;
+}
+
+.bouton-navigation {
+    display: inline-block;
+    background-color: #fcfcfc;
+    text-decoration: none;
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+    transition: 0.3s;
+    color: white;
+    border-radius: 10px;
+}
+
+.bouton-navigation p {
+    color: white;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    text-decoration: none;
+}
+
+.bouton-navigation:hover {
+    background-color: white;
+    color: #202122;
+}
+
+.lien_cours {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-decoration: none;
+    color: white;
+    border: 3px solid white;
+    background-color: #202122;
+    border-radius: 10px;
+}
+
+.lien_cours img {
+    width: 250px;
+    height: 120px;
+    object-fit: cover;
+    margin-bottom: 0px;
+    padding-bottom: 0px;
+    border-top-left-radius: 6px;
+    border-top-right-radius: 6px;
+}
+
+.lien_cours p {
+    text-decoration: none;
+    color: white;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    font-weight: bold;
+    font-size: 15px;
+}
+
+.lien_cours:hover {
+    background-color: white;
+}
+
+.lien_cours:hover p {
+    color: black;
+    font-weight: bold;
+}
+
+.lien_cours hr {
+    width: 100%;
+    padding: 0px;
+    margin: 0px;
+    height: 3px;
+    background-color: white;
+    border: none;
+}
+
+
+/* =======================================
+                COULEUR TEXTE
+   ======================================= */
+
+.balise {
+    color: rgb(88, 227, 81);
+}
+
+.white {
+    color: white;
+}
+
+.gris {
+    color: #6d7172;
+}
+
+.bleu {
+    color: #9CDCFE;
+}
+
+.bleu_fonce {
+    color: #2612ff;
+}
+
+.jaune {
+    color: #f5ce09;
+}
+
+.jaune_clair {
+    color: #dbd098;
+}
+
+.orange {
+    color: #D7BA7D;
+}
+
+.orange_fonce {
+    color: #d4792f;
+}
+
+.rouge {
+    color: #FF7B72;
+}
+
+.vert {
+    color: rgb(117, 234, 117);
+}
+
+.mauve {
+    color: #a71280;
+}
+
+.violet {
+    color: #643CAE;
+}
+
+.noir {
+    color: black;
+}
+
+/* =======================================
+            COURS CARROUSEL DYNAMIQUE
+   ======================================= */
+
+.PageCarrouselDynamique {
+    display: flex;
+    flex-direction: column;
+}
+
+.ConteneurImageCarrouselDynamique {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+}
+
+.ImageCarousel {
+    width: 700px;
+    height: auto;
+    margin-bottom: 20px;
+}
+
+.ConteneurTexteCarrouselDynamique {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.ConteneurTexteCentreCarrouselDynamique p {
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+.ConteneurTexteAligneGaucheCarrouselDynamique {
+    display: flex;
+    flex-direction: column;
+}
+
+.ConteneurTexteAligneGaucheCarrouselDynamique p {
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+.ConteneurTexteAligneGaucheCarrouselDynamique li {
+    color: white;
+    font-family: Arial, sans-serif;
+    margin-left: 50px;
+}
+
+.Balise1 {
+    margin-left: 40px;
+}
+
+.Balise2 {
+    margin-left: 80px;
+}
+
+.Balise3 {
+    margin-left: 120px;
+}
+
+.Balise4 {
+    margin-left: 160px;
+}
+
+.SansEspaceHautBalise {
+    margin-top: 0;
+}
+
+.SansEspaceBasBalise {
+    margin-bottom: 0;  
+}
+
+.EspaceTexte {
+    margin-left: 40px;
+}
+
+.EspaceTexte2 {
+    margin-left: 80px;
+}
+
+.EspaceTexte3 {
+    margin-left: 120px;
+}
+
+.EspaceTexte20px {
+    margin-left: 20px;
+}
+
+.EspacePartie1HTML {
+    margin-left: 260px;
+}
+
+.EspacePartie2CSS {
+    margin-left: 430px;
+}
+
+.EspaceTitre {
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+
+.EspaceHaut {
+    margin-top: 80px;
+}
+
+.TexteSouligne {
+    text-decoration: underline;
+}
+
+.ExempleSlide {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-width: 400px;
+    max-width: 400px;
+    min-height: 100px;
+    max-height: 100px;
+    background-color: #B9D8F4;
+    border-radius: 20px;
+}
+
+.ExempleSlide  p {
+    text-align: center;
+    color: #24547D;
+}
+
+.ExempleConteneur {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    min-width: 600px;
+    max-width: 600px;
+    min-height: 300px;
+    max-height: 300px;
+    background-color: #DCEBFA;
+    border-radius: 20px; 
+}
+
+.ExempleConteneur p {
+    font-family: Arial, sans-serif;
+}
+
+.ExempleConteneur p:first-of-type {
+    color: black;
+    margin-bottom: 0;
+}
+
+.ExempleConteneur p:nth-of-type(2) {
+    color: #517798;
+    font-size: 14px;
+}
+
+.ExemplePiste {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+    min-width: 570px;
+    max-width: 570px;
+    min-height: 200px;
+    max-height: 200px;
+    background-color: #B8D5F0;
+    border-radius: 20px; 
+}
+
+.ExemplePiste p {
+    font-size: 14px;
+    font-family: Arial, sans-serif;
+}
+
+.ConteneurDExemple {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    width: 100%;
+    padding: 0 30px;
+}
+
+.ExempleSlideDuConteneur {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 0px;
+    margin: 0px;
+    min-width: 160px;
+    max-width: 160px;
+    min-height: 110px;
+    max-height: 110px;
+    background-color: white;
+    border-radius: 20px; 
+}
+
+.TableauCarrouselDynamique {
+    border-color: transparent;
+    max-width: 500px;
+}

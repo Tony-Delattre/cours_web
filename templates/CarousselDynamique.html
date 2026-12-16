@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carrousel Dynamique</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+
+<body>
+
+    <header>
+
+        <div class="conteneur_menu">
+
+            <!-- Première ligne : logo -->
+            <div class="ligne_logo">
+
+                <img src="../images/logo_cerf.jpg" class="logo_cerf" alt="Logo Cerf">
+                <h1>Carrousel Dynamique</h1>
+
+            </div>
+
+            <!-- Ligne séparatrice -->
+            <hr class="separateur_menu">
+
+            <!-- Deuxième ligne : navigation -->
+            <nav class="navigation">
+
+                <a href="../index.html" class="liens_menu">
+                    Accueil
+                </a>
+
+                <div class="menu_deroulant">
+
+                    <a href="cours_html.html" class="liens_menu">
+                        Cours
+                    </a>
+                    
+
+                    <div class="sous_menu">
+
+                        <div class="sous_menu_deroulant">
+
+                            <a href="#" class="lien_categorie">
+                                Développement
+                            </a>
+
+                            <div class="sous_sous_menu">
+                                <a href="cours_html.html">HTML</a>
+                                <a href="cours_css.html">CSS</a>
+                                <a href="cours_javascript.html">JavaScript</a>
+                                <a href="cours_python.html">Python</a>
+                            </div>
+
+                        </div>
+
+                        <div class="sous_menu_deroulant">
+
+                            <a href="#" class="lien_categorie">
+                                Réseaux
+                            </a>
+
+                            <div class="sous_sous_menu">
+                                <a href="reseaux_1.html">Introduction aux réseaux</a>
+                                <a href="protocoles.html">Protocoles</a>
+                            </div>
+
+                        </div>
+
+                        <div class="sous_menu_deroulant">
+
+                            <a href="#" class="lien_categorie">
+                                Systèmes
+                            </a>
+
+                            <div class="sous_sous_menu">
+                                <a href="windows.html">Windows</a>
+                                <a href="linux.html">Linux</a>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </nav>
+
+        </div>
+
+    </header>
+
+    <main>
+        <section>
+            <div class="PageCarrouselDynamique">
+                <h1 class="EspaceTitre">La structure HTML</h1>
+                <div class="ConteneurImageCarrouselDynamique">
+                    <div class="ExempleConteneur">
+                        <p class="noir"><strong>Conteneur principal</strong></p>
+                        <p>Il définit la zone visible du carrousel</p>
+                        <div class="ExemplePiste">
+                            <p class="noir EspaceTexte20px"><strong>Piste (track)</strong></p>
+                            <p class="noir EspaceTexte20px">Il définit la zone visible du carrousel</p>
+                            <div class="ConteneurDExemple">
+                                <div class="ExempleSlideDuConteneur">
+                                    <p>1</p>
+                                    <p>Slide 1</p>
+                                </div>
+                                <div class="ExempleSlideDuConteneur">
+                                    <p>2</p>
+                                    <p>Slide 2</p>
+                                </div>
+                                <div class="ExempleSlideDuConteneur">
+                                    <p>3</p>
+                                    <p>Slide 3</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>                
+                </div>
+                <div class="ConteneurTexteCentreCarrouselDynamique EspacePartie1HTML">
+                    <p>1. Le conteneur principal : il délimite la zone dans laquelle les images seront visibles.</p>
+                    <p>2. La piste (track) : elle contient toutes les images et sera déplacée horizontalement.</p>
+                    <p>3. Les slides : chacune représente une image ou une &lt;div&gt; indépendante.</p>
+                </div>
+                <div class="ConteneurTexteAligneGaucheCarrouselDynamique">
+                    <p class="Balise1">&lt;<span class="balise">div </span><span class="bleu">class</span>=<span class="bleu">"Carrousel"</span>&gt;</p>
+                    <p class="Balise2">&lt;<span class="balise">div </span><span class="bleu">class</span>=<span class="bleu">"CarrouselTrack"</span>&gt;</p>
+                    <p class="Balise3 SansEspaceBasBalise">&lt;<span class="balise">div </span><span class="bleu">class</span>=<span class="bleu">"Slide"</span>&gt;</p>
+                    <p class="Balise4 SansEspaceHautBalise SansEspaceBasBalise">&lt;<span class="balise">img </span><span class="bleu">src</span>=<span class="bleu">"image1.jpg"</span>&gt;<span class="bleu"> alt</span>=<span class="bleu">"Image 1"</span>&gt;</p>
+                    <p class="Balise3 SansEspaceHautBalise">&lt;/<span class="balise">div</span>&gt;</p>
+                    <p class="Balise3 SansEspaceBasBalise">&lt;<span class="balise">div </span><span class="bleu">class</span>=<span class="bleu">"Slide"</span>&gt;</p>
+                    <p class="Balise4 SansEspaceHautBalise SansEspaceBasBalise">&lt;<span class="balise">img </span><span class="bleu">src</span>=<span class="bleu">"image2.jpg"</span>&gt;<span class="bleu"> alt</span>=<span class="bleu">"Image 2"</span>&gt;</p>
+                    <p class="Balise3 SansEspaceHautBalise">&lt;/<span class="balise">div</span>&gt;</p>
+                    <p class="Balise3 SansEspaceBasBalise">&lt;<span class="balise">div </span><span class="bleu">class</span>=<span class="bleu">"Slide"</span>&gt;</p>
+                    <p class="Balise4 SansEspaceHautBalise SansEspaceBasBalise">&lt;<span class="balise">img </span><span class="bleu">src</span>=<span class="bleu">"image3.jpg"</span>&gt;<span class="bleu"> alt</span>=<span class="bleu">"Image 3"</span>&gt;</p>
+                    <p class="Balise3 SansEspaceHautBalise">&lt;/<span class="balise">div</span>&gt;</p>
+                    <p class="Balise2">&lt;/<span class="balise">div</span>&gt;</p>
+                    <p class="Balise1">&lt;/<span class="balise">div</span>&gt;</p>
+                    <p class="EspaceTexte">Imaginons que chaque image mesure 800 pixels de largeur.</p>
+                    <p class="EspaceTexte">Nous avons donc :</p>
+                    <ul><li>Image 1 : de 0 à 800 px.</li></ul>
+                    <ul><li>Image 2 : de 800 à 1600 px.</li></ul>
+                    <ul><li>Image 3 : de 1600 à 2400 px.</li></ul>
+                    <p class="EspaceTexte">La piste contient donc 2400 pixels de contenu, mais le conteneur principal ne laisse voir que 800 pixels.</p>
+                    <p class="EspaceTexte">C'est précisément ce mécanisme qui permettra ensuite de faire défiler les images.</p>
+                </div>
+                <h1 class="EspaceTitre">Construire le carrousel en CSS</h1>
+                <div class="ConteneurTexteAligneGaucheCarrouselDynamique EspaceTexte">
+                    <p>Notre objectif est maintenant de faire en sorte que :</p>
+                    <p class="EspaceTexte2">1. Le carrousel possède une largeur définie.</p>
+                    <p class="EspaceTexte2">2. Les images soient alignées horizontalement.</p>
+                    <p class="EspaceTexte2">3. Une seule image soit visible à la fois.</p>
+                    <p class="EspaceTexte2">4. Les images ne débordent pas visuellement du conteneur.</p>
+                    <p class="SansEspaceBasBalise"><span class="orange_fonce">.Carrousel </span><span class="jaune">&#123;</span></p>
+                    <p class="EspaceTexte SansEspaceHautBalise SansEspaceBasBalise"><span class="bleu">width</span>: <span class="vert">800px</span>; <span class="gris">Définit la largeur du carrousel.</span></p>
+                    <p class="EspaceTexte SansEspaceHautBalise SansEspaceBasBalise"><span class="bleu">height</span>: <span class="vert">400px</span>; <span class="gris">Définit sa hauteur.</span></p>
+                    <p class="EspaceTexte SansEspaceHautBalise SansEspaceBasBalise"><span class="bleu">overflow</span>: <span class="vert">hidden</span>; <span class="gris">Permet de masquer tout ce qui dépasse des dimensions du conteneur.</span></p>
+                    <p class="EspaceTexte SansEspaceHautBalise SansEspaceBasBalise"><span class="bleu">position</span>: <span class="vert">relative</span>;</p>
+                    <p class="SansEspaceHautBalise SansEspaceBasBalise"><span class="jaune">&#125;</span></p>
+                    <p class="SansEspaceBasBalise"><span class="orange_fonce">.CarrouselTrack </span><span class="jaune">&#123;</span></p>
+                    <p class="EspaceTexte SansEspaceHautBalise SansEspaceBasBalise"><span class="bleu">display</span>: <span class="vert">flex</span>; <span class="gris">Pour pouvoir placer les div horizontalement.</span></p>
+                    <p class="SansEspaceHautBalise SansEspaceBasBalise"><span class="jaune">&#125;</span></p>
+                    <p class="SansEspaceBasBalise"><span class="orange_fonce">.Slide </span><span class="jaune">&#123;</span></p>
+                    <p class="EspaceTexte SansEspaceHautBalise SansEspaceBasBalise"><span class="bleu">width</span>: <span class="vert">800px</span>;</p>
+                    <p class="EspaceTexte SansEspaceHautBalise SansEspaceBasBalise"><span class="bleu">height</span>: <span class="vert">400px</span>;</p>
+                    <p class="EspaceTexte SansEspaceHautBalise SansEspaceBasBalise"><span class="bleu">flex-shrink</span>: <span class="vert">0</span>; <span class="gris">Permet d'empecher Flexbox de réduire la taille des éléments pour qu'ils puissent conserver 800px de largeur.</span></p>
+                    <p class="SansEspaceHautBalise SansEspaceBasBalise"><span class="jaune">&#125;</span></p>
+                    <p class="SansEspaceBasBalise"><span class="orange_fonce">.Slide img </span><span class="jaune">&#123;</span></p>
+                    <p class="EspaceTexte SansEspaceHautBalise SansEspaceBasBalise"><span class="bleu">width</span>: <span class="vert">100%</span>;</p>
+                    <p class="EspaceTexte SansEspaceHautBalise SansEspaceBasBalise"><span class="bleu">height</span>: <span class="vert">100%</span>;</p>
+                    <p class="EspaceTexte SansEspaceHautBalise SansEspaceBasBalise"><span class="bleu">object-fit</span>: <span class="vert">cover</span>; <span class="gris">Permet à l'image de remplir entièrement sa slide sans être déformée.</span></p>
+                    <p class="SansEspaceHautBalise SansEspaceBasBalise"><span class="jaune">&#125;</span></p>
+                </div>
+                <h1 class="EspaceTitre">Déplacer les slides horizontalement</h1>
+                <div class="ConteneurTexteAligneGaucheCarrouselDynamique EspaceTexte">
+                    <p>Jusqu'à présent, nous avons construit un carrousel qui affiche uniquement la première image.</p>
+                    <p>Notre objectif est maintenant de pouvoir afficher la deuxième, puis la troisième, sans recharger la page.</p>
+                    <p class="TexteSouligne"><strong>Comprendre le principe du déplacement</strong></p>
+                    <p>Dans notre exemple :</p>
+                    <ul><li>Le carrousel mesure 800 px de largeur.</li></ul>
+                    <ul><li>Chaque slide mesure 800 px de largeur.</li></ul>
+                    <ul><li>Nous avons 3 slides.</li></ul>
+                    <p>La piste mesure donc 2400 px.</p>
+                </div>
+                <div class="ConteneurTexteCentreCarrouselDynamique EspacePartie1HTML">
+                    <p>Position initiale : slide 1</p>
+                    <div class="ExempleSlide">
+                        <p><strong>1</strong></p>
+                        <p><strong>slide 1</strong></p>
+                    </div>
+                    <p><small>Les slides 2 et 3 sont situées à droite, hors de la zone visible.</small></p>
+                    <p class="EspaceHaut">Après un déplacement de -800px : slide 2</p>
+                    <div class="ExempleSlide">
+                        <p><strong>2</strong></p>
+                        <p><strong>slide 2</strong></p>
+                    </div>
+                    <p><small>La piste entière s'est déplacée de 800px vers la gauche.</small></p>
+                    <p class="EspaceHaut">Après un déplacement de -1600px : slide 3</p>
+                    <div class="ExempleSlide">
+                        <p><strong>3</strong></p>
+                        <p><strong>slide 3</strong></p>
+                    </div>
+                    <p><small>La piste entière s'est déplacée de 1600px vers la gauche.</small></p>               
+                </div>
+                <div class="ConteneurTexteAligneGaucheCarrouselDynamique EspaceTexte">
+                    <p>Nous ne déplaçons pas les images individuellement. Nous déplaçons toute la piste (CarrouselTrack).</p>
+                    <p class="TexteSouligne"><strong>Découvrir transform: translateX()</strong></p>
+                    <p>En CSS, il existe une propriété qui permet de déplacer un élément horizontalement :</p>
+                    <p><span class="bleu">transform</span>: <span class="jaune">translateX</span><span class="violet">(</span><span class="vert">-800px</span><span class="violet">)</span>;</p>
+                    <p class="TexteSouligne">Quelques exemples :</p>
+                    <p class="SansEspaceHautBalise SansEspaceBasBalise"><span class="bleu">transform</span>: <span class="jaune">translateX</span><span class="violet">(</span><span class="vert">0</span><span class="violet">)</span>; -> <span class="gris"> Position initiale</span></p>
+                    <p class="SansEspaceHautBalise SansEspaceBasBalise"><span class="bleu">transform</span>: <span class="jaune">translateX</span><span class="violet">(</span><span class="vert">-800px</span><span class="violet">)</span>; -> <span class="gris"> Déplacement de 800 px à gauche</span></p>
+                    <p class="SansEspaceHautBalise SansEspaceBasBalise"><span class="bleu">transform</span>: <span class="jaune">translateX</span><span class="violet">(</span><span class="vert">-1600px</span><span class="violet">)</span>; -> <span class="gris"> Déplacement de 1600 px à gauche</span></p>
+                    <p class="SansEspaceHautBalise SansEspaceBasBalise"><span class="bleu">transform</span>: <span class="jaune">translateX</span><span class="violet">(</span><span class="vert">800px</span><span class="violet">)</span>; -> <span class="gris"> Déplacement de 800 px à droite</span></p>
+                </div>
+                <h1 class="EspaceTitre">Faire intervenir JavaScript</h1>
+                <div class="ConteneurTexteAligneGaucheCarrouselDynamique EspaceTexte">
+                    <p>Nous allons utiliser JavaScript pour calculer automatiquement le déplacement nécessaire.</p>
+                    <p><span class="rouge">let</span><span class="violet"> index</span> =<span class="orange"> 0</span>;</p>
+                    <p>Cette variable mémorise la position actuelle du carrousel.</p>
+                    <ul>
+                        <li>index = 0 : première image.</li>
+                        <li>index = 1 : deuxième image.</li>
+                        <li>index = 2 : troisième image.</li>
+                    </ul>
+                    <p>Maintenant, ajoutons cette fonction :</p>
+                    <p><span class="rouge">const</span><span class="violet"> track</span> = <span class="violet">document.querySelector</span>(<span class="vert">".CarrouselTrack"</span>); <span class="gris"> -> Recherche dans le HTML le premier élément possédant la classe .CarrouselTrack.</span></p>
+                    <p class="SansEspaceBasBalise"><span class="rouge">function</span><span class="violet"> afficherSlide</span>() &#123;<span class="gris"> -> Permet de modifier directement la propriété CSS transform de notre piste depuis JavaScript.</span></p>
+                    <p class="EspaceTexte20px SansEspaceHautBalise SansEspaceBasBalise"><span class="rouge">track</span>.<span class="jaune">style</span>.<span class="jaune">transform</span> = <span class="vert">`translateX(-</span>$&#123;<span class="violet">index</span> <span class="mauve">*</span> <span class="orange_fonce">800</span>&#125;<span class="vert">px)`</span>;</p>
+                    <p class="SansEspaceHautBalise">&#125;</p>
+                    <p>-</span>$&#123;<span class="violet">index</span> <span class="mauve">*</span> <span class="orange_fonce">800</span>&#125;<span class="vert">px</span>;</p>
+                    <p>C'est ici que tout se joue.</p>
+                    <table class="TableauCarrouselDynamique">
+                        <thead>
+                            <tr>
+                                <th class="TableauCarrouselDynamique"><strong>Index</strong></th>
+                                <th class="TableauCarrouselDynamique"><strong>Calcul</strong></th>
+                                <th class="TableauCarrouselDynamique"><strong>Déplacement</strong></th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <td class="TableauCarrouselDynamique">0</td>
+                                <td class="TableauCarrouselDynamique">0 × 800</td>
+                                <td class="TableauCarrouselDynamique">0 px</td>
+                            </tr>
+                            <tr>
+                                <td class="TableauCarrouselDynamique">1</td>
+                                <td class="TableauCarrouselDynamique">1 × 800</td>
+                                <td class="TableauCarrouselDynamique">-800 px</td>
+                            </tr>
+                            <tr>
+                                <td class="TableauCarrouselDynamique">2</td>
+                                <td class="TableauCarrouselDynamique">2 × 800</td>
+                                <td class="TableauCarrouselDynamique">-1600 px</td>
+                            </tr>
+                        </tbody>
+                    </table>
+
+                </div>
+                <h1 class="EspaceTitre">Créer les boutons précédent / suivant</h1>
+                <div class="ConteneurTexteAligneGaucheCarrouselDynamique EspaceTexte">
+                    <p class="TexteSouligne"><strong>Ajouter les boutons en HTML</strong></p>
+                    <p class="Balise1">&lt;<span class="balise">div </span><span class="bleu">class</span>=<span class="bleu">"Carrousel"</span>&gt;</p>
+                    <p class="Balise2">&lt;<span class="balise">button </span><span class="bleu">class</span>=<span class="bleu">"Precedent"</span>&gt;❮&lt;/<span class="balise">button</span>&gt;</p>
+                    <p class="Balise2">&lt;<span class="balise">div </span><span class="bleu">class</span>=<span class="bleu">"CarrouselTrack"</span>&gt;</p>
+                    <p class="Balise3 SansEspaceBasBalise">&lt;<span class="balise">div </span><span class="bleu">class</span>=<span class="bleu">"Slide"</span>&gt;</p>
+                    <p class="Balise4 SansEspaceHautBalise SansEspaceBasBalise">&lt;<span class="balise">img </span><span class="bleu">src</span>=<span class="bleu">"image1.jpg"</span>&gt;<span class="bleu"> alt</span>=<span class="bleu">"Image 1"</span>&gt;</p>
+                    <p class="Balise3 SansEspaceHautBalise">&lt;/<span class="balise">div</span>&gt;</p>
+                    <p class="Balise3 SansEspaceBasBalise">&lt;<span class="balise">div </span><span class="bleu">class</span>=<span class="bleu">"Slide"</span>&gt;</p>
+                    <p class="Balise4 SansEspaceHautBalise SansEspaceBasBalise">&lt;<span class="balise">img </span><span class="bleu">src</span>=<span class="bleu">"image2.jpg"</span>&gt;<span class="bleu"> alt</span>=<span class="bleu">"Image 2"</span>&gt;</p>
+                    <p class="Balise3 SansEspaceHautBalise">&lt;/<span class="balise">div</span>&gt;</p>
+                    <p class="Balise3 SansEspaceBasBalise">&lt;<span class="balise">div </span><span class="bleu">class</span>=<span class="bleu">"Slide"</span>&gt;</p>
+                    <p class="Balise4 SansEspaceHautBalise SansEspaceBasBalise">&lt;<span class="balise">img </span><span class="bleu">src</span>=<span class="bleu">"image3.jpg"</span>&gt;<span class="bleu"> alt</span>=<span class="bleu">"Image 3"</span>&gt;</p>
+                    <p class="Balise3 SansEspaceHautBalise">&lt;/<span class="balise">div</span>&gt;</p>
+                    <p class="Balise2">&lt;/<span class="balise">div</span>&gt;</p>
+                    <p class="Balise2">&lt;<span class="balise">button </span><span class="bleu">class</span>=<span class="bleu">"Suivant"</span>&gt;❯&lt;/<span class="balise">button</span>&gt;</p>
+                    <p class="Balise1">&lt;/<span class="balise">div</span>&gt;</p>
+
+                    <p class="TexteSouligne"><strong>Positionner les boutons en CSS</strong></p>
+                    <p class="SansEspaceBasBalise"><span class="orange_fonce">.Precedent, .Suivant </span><span class="jaune">&#123;</span></p>
+                    <p class="EspaceTexte SansEspaceHautBalise SansEspaceBasBalise"><span class="bleu">position</span>: <span class="vert">absolute</span>; <span class="gris">Permet de positionner les boutons indépendamment du flux normal de la page.</span></p>
+                    <p class="EspaceTexte SansEspaceHautBalise SansEspaceBasBalise"><span class="bleu">top</span>: <span class="vert">50%</span>; <span class="gris">Positionne le haut du bouton à 50 % de la hauteur du carrousel.</span></p>
+                    <p class="EspaceTexte SansEspaceHautBalise SansEspaceBasBalise"><span class="bleu">transform</span>: <span class="violet">translateY</span>(<span class="vert">-50%</span>); <span class="gris">Décale le bouton vers le haut de la moitié de sa propre hauteur.</span></p>
+                    <p class="EspaceTexte SansEspaceHautBalise SansEspaceBasBalise"><span class="bleu">z-index</span>: <span class="vert">2</span>; <span class="gris">Permet de placer les boutons devant les images.</span></p>
+                    <p class="EspaceTexte SansEspaceHautBalise SansEspaceBasBalise"><span class="bleu">cursor</span>: <span class="vert">pointer</span>;</p>
+                    <p class="SansEspaceHautBalise SansEspaceBasBalise"><span class="jaune">&#125;</span></p>
+
+                    <p class="SansEspaceBasBalise"><span class="orange_fonce">.Precedent </span><span class="jaune">&#123;</span></p>
+                    <p class="EspaceTexte SansEspaceHautBalise SansEspaceBasBalise"><span class="bleu">left</span>: <span class="vert">10px</span>; <span class="gris">Définit la largeur du carrousel.</span></p>          
+                    <p class="SansEspaceHautBalise SansEspaceBasBalise"><span class="jaune">&#125;</span></p>
+
+                    <p class="SansEspaceBasBalise"><span class="orange_fonce">.Suivant </span><span class="jaune">&#123;</span></p>
+                    <p class="EspaceTexte SansEspaceHautBalise SansEspaceBasBalise"><span class="bleu">right</span>: <span class="vert">10px</span>; <span class="gris">Définit la largeur du carrousel.</span></p>          
+                    <p class="SansEspaceHautBalise SansEspaceBasBalise"><span class="jaune">&#125;</span></p>
+
+                    <p class="TexteSouligne EspaceHaut"><strong>Ajouter le JavaScript</strong></p>
+                    <p><span class="rouge">const</span><span class="violet"> boutonPrecedent</span> = <span class="violet">document.querySelector</span>(<span class="vert">".Precedent"</span>); <span class="gris"> -> On récupère le bouton gauche.</span></p>
+                    <p><span class="rouge">const</span><span class="violet"> boutonSuivant</span> = <span class="violet">document.querySelector</span>(<span class="vert">".Suivant"</span>); <span class="gris"> -> On récupère le bouton droit.</span></p>
+
+                    <p class="TexteSouligne EspaceHaut"><strong>Ajouter des addEventListener</strong></p>
+                    <p class="SansEspaceBasBalise"><span class="violet">boutonSuivant.addEventListener</span><span class="orange_fonce">(</span><span class="vert">"click"</span>,<span class="rouge"> function</span><span class="orange">()</span><span class="jaune"> &#123;</span></p>
+                    <p class="EspaceTexte SansEspaceBasBalise"><span class="rouge">if</span> (<span class="violet">index</span> <span class="rouge">< </span><span class="violet">slides</span>.<span class="jaune">length</span> <span class="orange_fonce">- 1</span>) <span class="jaune_clair">&#123;</span><span class="gris"> ->  On vérifie que nous ne sommes pas déjà sur la dernière image.</span></p>
+                    <p class="EspaceTexte2 SansEspaceBasBalise"><span class="violet">index</span><span class="rouge">++</span>;<span class="gris"> ->  manière raccourcie d'écrire : index = index + 1;</span></p>
+                    <p class="EspaceTexte SansEspaceBasBalise">&#125;<span class="rouge"> else </span>&#123;</p>
+                    <p class="EspaceTexte2 SansEspaceBasBalise"><span class="violet">index</span> = <span class="orange_fonce">0</span><span class="gris"> ->  Pour revenir à la première image.</span></p>
+                    <p class="EspaceTexte SansEspaceBasBalise"><span class="violet">afficherSlide</span><span class="mauve">()</span>;<span class="gris"> ->  Appelle de la fonction afficherSlide.</span></p>
+                    <p class="EspaceTexte SansEspaceBasBalise"><span class="jaune_clair">&#125;</span></p>
+                    <p><span class="jaune">&#125;</span><span class="orange_fonce">)</span>;</p>
+
+                    <p class="SansEspaceBasBalise"><span class="violet">boutonPrecedent.addEventListener</span><span class="orange_fonce">(</span><span class="vert">"click"</span>,<span class="rouge"> function</span><span class="orange">()</span><span class="jaune"> &#123;</span></p>
+                    <p class="EspaceTexte SansEspaceBasBalise"><span class="rouge">if</span> (<span class="violet">index</span> <span class="rouge">></span> <span class="orange_fonce">0</span>) <span class="jaune_clair">&#123;</span><span class="gris"> ->  On vérifie que nous ne sommes pas déjà sur la première image.</span></p>
+                    <p class="EspaceTexte2 SansEspaceBasBalise"><span class="violet">index</span><span class="rouge">--</span>;<span class="gris"> ->  manière raccourcie d'écrire : index = index - 1;</span></p>
+                    <p class="EspaceTexte SansEspaceBasBalise">&#125;<span class="rouge"> else </span>&#123;</p>
+                    <p class="EspaceTexte2 SansEspaceBasBalise"><span class="violet">index </span>=<span class="violet"> slides</span>.<span class="jaune">length</span> <span class="orange_fonce">- 1</span>;<span class="jaune_clair">&#123;</span><span class="gris"> ->  Pour revenir à la dernière image.</span></p>
+                    <p class="EspaceTexte SansEspaceBasBalise"><span class="violet">afficherSlide</span><span class="mauve">()</span>;<span class="gris"> ->  Appelle de la fonction afficherSlide.</span></p>
+                    <p class="EspaceTexte SansEspaceBasBalise"><span class="jaune_clair">&#125;</span></p>
+                    <p><span class="jaune">&#125;</span><span class="orange_fonce">)</span>;</p>
+                </div>
+                
+                <h1 class="EspaceTitre">Créer les bullet points dynamiques</h1>
+                <div class="ConteneurTexteAligneGaucheCarrouselDynamique EspaceTexte">
+                    <p class="TexteSouligne"><strong>Ajouter les bullet points en HTML</strong></p>
+                    <p class="Balise1">&lt;<span class="balise">div </span><span class="bleu">class</span>=<span class="bleu">"Carrousel"</span>&gt;</p>
+                    <p class="Balise2">&lt;<span class="balise">button </span><span class="bleu">class</span>=<span class="bleu">"Precedent"</span>&gt;❮&lt;/<span class="balise">button</span>&gt;</p>
+                    <p class="Balise2">&lt;<span class="balise">div </span><span class="bleu">class</span>=<span class="bleu">"CarrouselTrack"</span>&gt;</p>
+                    <p class="Balise3 SansEspaceBasBalise">&lt;<span class="balise">div </span><span class="bleu">class</span>=<span class="bleu">"Slide"</span>&gt;</p>
+                    <p class="Balise4 SansEspaceHautBalise SansEspaceBasBalise">&lt;<span class="balise">img </span><span class="bleu">src</span>=<span class="bleu">"image1.jpg"</span>&gt;<span class="bleu"> alt</span>=<span class="bleu">"Image 1"</span>&gt;</p>
+                    <p class="Balise3 SansEspaceHautBalise">&lt;/<span class="balise">div</span>&gt;</p>
+                    <p class="Balise3 SansEspaceBasBalise">&lt;<span class="balise">div </span><span class="bleu">class</span>=<span class="bleu">"Slide"</span>&gt;</p>
+                    <p class="Balise4 SansEspaceHautBalise SansEspaceBasBalise">&lt;<span class="balise">img </span><span class="bleu">src</span>=<span class="bleu">"image2.jpg"</span>&gt;<span class="bleu"> alt</span>=<span class="bleu">"Image 2"</span>&gt;</p>
+                    <p class="Balise3 SansEspaceHautBalise">&lt;/<span class="balise">div</span>&gt;</p>
+                    <p class="Balise3 SansEspaceBasBalise">&lt;<span class="balise">div </span><span class="bleu">class</span>=<span class="bleu">"Slide"</span>&gt;</p>
+                    <p class="Balise4 SansEspaceHautBalise SansEspaceBasBalise">&lt;<span class="balise">img </span><span class="bleu">src</span>=<span class="bleu">"image3.jpg"</span>&gt;<span class="bleu"> alt</span>=<span class="bleu">"Image 3"</span>&gt;</p>
+                    <p class="Balise3 SansEspaceHautBalise">&lt;/<span class="balise">div</span>&gt;</p>
+                    <p class="Balise2">&lt;/<span class="balise">div</span>&gt;</p>
+                    <p class="Balise2">&lt;<span class="balise">button </span><span class="bleu">class</span>=<span class="bleu">"Suivant"</span>&gt;❯&lt;/<span class="balise">button</span>&gt;</p>
+                    <p class="Balise2">&lt;<span class="balise">div </span><span class="bleu">class</span>=<span class="bleu">"CarrouselPagination"</span>&gt;❯&lt;/<span class="balise">div</span>&gt;</p>
+                    <p class="Balise1">&lt;/<span class="balise">div</span>&gt;</p>
+
+                    <p class="TexteSouligne EspaceHaut"><strong>Mettre en forme les bullet points en CSS</strong></p>
+                    <p class="SansEspaceBasBalise"><span class="orange_fonce">.CarrouselPagination </span><span class="jaune">&#123;</span></p>
+                    <p class="EspaceTexte SansEspaceHautBalise SansEspaceBasBalise"><span class="bleu">position</span>: <span class="vert">absolute</span>; <span class="gris"> -> Permet de positionner les boutons indépendamment du flux normal de la page.</span></p>
+                    <p class="EspaceTexte SansEspaceHautBalise SansEspaceBasBalise"><span class="bleu">bottom</span>: <span class="vert">15px</span>; <span class="gris"> -> Positionne les points à 15 px du bas du carrousel.</span></p>
+                    <p class="EspaceTexte SansEspaceHautBalise SansEspaceBasBalise"><span class="bleu">left</span>: <span class="vert">50%</span>; <span class="gris"> -> Positionne le bord gauche du conteneur à 50 % de la largeur.</span></p>
+                    <p class="EspaceTexte SansEspaceHautBalise SansEspaceBasBalise"><span class="bleu">transform</span>: <span class="violet">translateX</span>(<span class="vert">-50%</span>); <span class="gris"> -> Recentre réellement le conteneur.</span></p>
+                    <br>
+                    <p class="EspaceTexte SansEspaceHautBalise SansEspaceBasBalise"><span class="bleu">display</span>: <span class="vert">flex</span>; <span class="gris"> -> Aligne les bullet points horizontalement.</span></p>
+                    <p class="EspaceTexte SansEspaceHautBalise SansEspaceBasBalise"><span class="bleu">gap</span>: <span class="vert">10px</span>; <span class="gris"> -> Crée un espace de 10 px entre chaque point.</span></p>
+                    <p class="EspaceTexte SansEspaceHautBalise SansEspaceBasBalise"><span class="bleu">z-index</span>: <span class="vert">2</span>; <span class="gris"> -> Permet de placer les boutons devant les images.</span></p>
+                    <p class="SansEspaceHautBalise SansEspaceBasBalise"><span class="jaune">&#125;</span></p>
+
+                    <p class="SansEspaceBasBalise"><span class="orange_fonce">.BulletPoint </span><span class="jaune">&#123;</span></p>
+                    <p class="EspaceTexte SansEspaceHautBalise SansEspaceBasBalise"><span class="bleu">width</span>: <span class="vert">12px</span>; 
+                    <p class="EspaceTexte SansEspaceHautBalise SansEspaceBasBalise"><span class="bleu">height</span>: <span class="vert">12px</span>; 
+                    <p class="EspaceTexte SansEspaceHautBalise SansEspaceBasBalise"><span class="bleu">border-radius</span>: <span class="vert">50%</span>; 
+                    <p class="EspaceTexte SansEspaceHautBalise SansEspaceBasBalise"><span class="bleu">background-color</span>: <span class="vert">white</span>; 
+                    <p class="EspaceTexte SansEspaceHautBalise SansEspaceBasBalise"><span class="bleu">border</span>: <span class="vert">1px solid black</span>; 
+                    <p class="EspaceTexte SansEspaceHautBalise SansEspaceBasBalise"><span class="bleu">cursor</span>: <span class="vert">pointer</span>;
+                    <p class="SansEspaceHautBalise SansEspaceBasBalise"><span class="jaune">&#125;</span></p>       
+
+                    <p class="SansEspaceBasBalise"><span class="orange_fonce">.BulletPoint.Actif </span><span class="jaune">&#123;</span></p>
+                    <p class="EspaceTexte SansEspaceHautBalise SansEspaceBasBalise"><span class="bleu">background-color</span>: <span class="vert">#E8833A</span>; <span class="gris"> -> Permet de modifier l'apparence du bullet point actif.</span></p>
+                    <p class="SansEspaceHautBalise SansEspaceBasBalise"><span class="jaune">&#125;</span></p>       
+
+                    <p class="TexteSouligne EspaceHaut"><strong>Récupérer le conteneur des bullet points</strong></p>
+                    <p><span class="rouge">const</span><span class="violet"> pagination</span> = <span class="violet">document.querySelector</span>(<span class="vert">".CarrouselPagination"</span>);</p>
+
+                    <p class="TexteSouligne EspaceHaut"><strong>Créer automatiquement les bullet points</strong></p>
+                    <p><span class="violet">slides</span>.<span class="violet">forEach</span>(<span class="rouge">function</span>(<span class="violet">slide</span>, <span class="violet">i</span>) &#123;<span class="gris"> -> Permet de parcourir toutes les slides.</span></p>
+                    <p class="EspaceTexte"><span class="rouge">const</span><span class="violet"> bullet</span> = <span class="violet">document.createElement</span>(<span class="vert">"button"</span>);<span class="gris"> -> Crée l'élément en mémoire, mais ne l'ajoute pas encore à la page.</span></p>
+                    <p class="EspaceTexte"><span class="violet">bullet</span>.<span class="jaune">classList</span>.<span class="violet">add</span>(<span class="vert">"BulletPoint"</span>);<span class="gris"> -> Attributions de la classe CSS BulletPoint au nouveau bouton.</span></p>
+                    <p class="EspaceTexte"><span class="violet"> pagination</span>.<span class="violet">appendChild</span>(<span class="violet">bullet</span>);<span class="gris"> -> Ajoute le bouton dans notre conteneur HTML .CarrouselPagination.</span></p>
+                    <p>&#125;);</p>
+
+                    <p class="TexteSouligne EspaceHaut"><strong>Identifier le bullet point actif</strong></p>
+                    <p><span class="rouge">const</span><span class="violet"> bullets</span> = <span class="violet">pagination.querySelectorAll</span>(<span class="vert">".BulletPoint"</span>);<span class="gris"> -> Récupère tous les bullet points que nous venons de créer.</span></p>
+                    <p class="SansEspaceBasBalise"><span class="rouge">function </span><span class="violet">actualiserPagination</span>() &#123;</p>
+                    <p class="EspaceTexte SansEspaceBasBalise"> <span class="violet">bullets</span>.<span class="violet">forEach</span>(<span class="rouge">function</span>(<span class="violet">bullet</span>,<span class="violet"> i</span>) &#123;</p>
+                    <p class="EspaceTexte2 SansEspaceBasBalise"><span class="rouge">if</span> (<span class="violet">i </span><span class="rouge">=== </span><span class="violet">index</span>) &#123;<span class="gris"> -> Compare l'index du bullet point avec l'index de l'image actuellement affichée.</span></p>
+                    <p class="EspaceTexte3 SansEspaceBasBalise"><span class="violet">bullet</span>.<span class="jaune">classList</span>.<span class="violet">add</span>(<span class="vert">"Actif"</span>);<span class="gris"> -> Ajoute la classe CSS Actif au bullet point correspondant.</span></p>
+                    <p class="EspaceTexte2 SansEspaceBasBalise">&#125;<span class="rouge"> else </span>&#123;</p>
+                    <p class="EspaceTexte3 SansEspaceBasBalise"><span class="violet">bullet</span>.<span class="jaune">classList</span>.<span class="violet">remove</span>(<span class="vert">"Actif"</span>);<span class="gris"> -> Retire cette classe aux autres bullet points.</span></p>
+                    <p class="EspaceTexte2 SansEspaceBasBalise">&#125;</p>
+                    <p class="EspaceTexte SansEspaceBasBalise">&#125;);</p>
+                    <p class="SansEspaceBasBalise">&#125;</p>
+
+                    <p class="TexteSouligne EspaceHaut"><strong>Synchroniser les deux fonctions</strong></p>
+                    <p>Il faut maintenant modifier la fonction <span class="violet"> afficherSlide</span>().</p>
+                    <p>Il faut lui ajouter un appel à la fonction <span class="violet">actualiserPagination</span>() :</p>
+                    <p class="SansEspaceBasBalise"><span class="rouge">function</span><span class="violet"> afficherSlide</span>() &#123;<span class="gris"> -> Permet de modifier directement la propriété CSS transform de notre piste depuis JavaScript.</span></p>
+                    <p class="EspaceTexte20px SansEspaceBasBalise"><span class="rouge">track</span>.<span class="jaune">style</span>.<span class="jaune">transform</span> = <span class="vert">`translateX(-</span>$&#123;<span class="violet">index</span> <span class="mauve">*</span> <span class="orange_fonce">800</span>&#125;<span class="vert">px)`</span>;</p>
+                    <p class="EspaceTexte20px SansEspaceBasBalise"><span class="violet">actualiserPagination</span>() &#123;</p>
+                    <p class="SansEspaceHautBalise">&#125;</p>
+                    <p>Désormais, chaque fois que l'on change d'image, les bullet points sont également actualisés.</p>
+                    <p class="SansEspaceHautBalise">C'est ce qu'on appelle synchroniser deux éléments de l'interface.</p>
+                    
+                    <p class="TexteSouligne EspaceHaut"><strong>Rendre les bullet points cliquables</strong></p>
+                    <p><span class="violet">slides</span>.<span class="violet">forEach</span>(<span class="rouge">function</span>(<span class="violet">slide</span>, <span class="violet">i</span>) &#123;<span class="gris"> -> Permet de parcourir toutes les slides.</span></p>
+                    <p class="EspaceTexte"><span class="rouge">const</span><span class="violet"> bullet</span> = <span class="violet">document.createElement</span>(<span class="vert">"button"</span>);<span class="gris"> -> Crée l'élément en mémoire, mais ne l'ajoute pas encore à la page.</span></p>
+                    <p class="EspaceTexte"><span class="violet">bullet</span>.<span class="jaune">classList</span>.<span class="violet">add</span>(<span class="vert">"BulletPoint"</span>);<span class="gris"> -> Attributions de la classe CSS BulletPoint au nouveau bouton.</span></p>
+                    <p class="EspaceTexte"><span class="violet"> pagination</span>.<span class="violet">appendChild</span>(<span class="violet">bullet</span>);<span class="gris"> -> Ajoute le bouton dans notre conteneur HTML .CarrouselPagination.</span></p>
+                    <p class="EspaceTexte"><span class="violet">bullet</span>.<span class="violet">addEventlistener</span>(<span class="vert">"click"</span>),<span class="rouge">function</span>() &#123;</p>
+                    <p class="EspaceTexte2"><span class="violet">index </span><span class="rouge">= </span><span class="violet">i</span>;</p>
+                    <p class="EspaceTexte2"><span class="violet">afficherSlide</span>()</p>
+                    <p class="EspaceTexte">&#125;);</p>
+                    <p>&#125;);</p>
+                </div>
+
+                <h1 class="EspaceTitre">Code JavaScript complet</h1>
+                <div class="ConteneurTexteAligneGaucheCarrouselDynamique EspaceTexte">
+                    <p><span class="rouge">const</span><span class="violet"> track</span> = <span class="violet">document.querySelector</span>(<span class="vert">".CarrouselTrack"</span>); <span class="gris"> -> Recherche dans le HTML le premier élément possédant la classe .CarrouselTrack.</span></p>
+                    <p><span class="rouge">const</span><span class="violet"> slides</span> = <span class="violet">document.querySelectorAll</span>(<span class="vert">".Slide"</span>);</p>
+                    <p class="SansEspaceBasBalise"><span class="rouge">const</span><span class="violet"> boutonPrecedent</span> = <span class="violet">document.querySelector</span>(<span class="vert">".Precedent"</span>); <span class="gris"> -> On récupère le bouton gauche.</span></p>
+                    <p class="SansEspaceHautBalise"><span class="rouge">const</span><span class="violet"> boutonSuivant</span> = <span class="violet">document.querySelector</span>(<span class="vert">".Suivant"</span>); <span class="gris"> -> On récupère le bouton droit.</span></p>
+                    <p><span class="rouge">const</span><span class="violet"> pagination</span> = <span class="violet">document.querySelector</span>(<span class="vert">".CarrouselPagination"</span>);</p>
+                    <p><span class="rouge">let</span><span class="violet"> index</span> =<span class="orange"> 0</span>;</p>
+                    <p><span class="gris">// Création des bullet points</span></p>
+                    <p><span class="violet">slides</span>.<span class="violet">forEach</span>(<span class="rouge">function</span>(<span class="violet">slide</span>, <span class="violet">i</span>) &#123;<span class="gris"> -> Permet de parcourir toutes les slides.</span></p>
+                    <p class="EspaceTexte"><span class="rouge">const</span><span class="violet"> bullet</span> = <span class="violet">document.createElement</span>(<span class="vert">"button"</span>);<span class="gris"> -> Crée l'élément en mémoire, mais ne l'ajoute pas encore à la page.</span></p>
+                    <p class="EspaceTexte"><span class="violet">bullet</span>.<span class="jaune">classList</span>.<span class="violet">add</span>(<span class="vert">"BulletPoint"</span>);<span class="gris"> -> Attributions de la classe CSS BulletPoint au nouveau bouton.</span></p>
+                    <p class="EspaceTexte"><span class="violet"> pagination</span>.<span class="violet">appendChild</span>(<span class="violet">bullet</span>);<span class="gris"> -> Ajoute le bouton dans notre conteneur HTML .CarrouselPagination.</span></p>
+                    <p class="EspaceTexte"><span class="violet">bullet</span>.<span class="violet">addEventlistener</span>(<span class="vert">"click"</span>),<span class="rouge">function</span>() &#123;</p>
+                    <p class="EspaceTexte2"><span class="violet">index </span><span class="rouge">= </span><span class="violet">i</span>;</p>
+                    <p class="EspaceTexte2"><span class="violet">afficherSlide</span>()</p>
+                    <p class="EspaceTexte">&#125;);</p>
+                    <p>&#125;);</p>
+                    <p><span class="gris">// Récupération des bullet points</span></p>
+                    <p><span class="rouge">const</span><span class="violet"> bullets</span> = <span class="violet">pagination.querySelectorAll</span>(<span class="vert">".BulletPoint"</span>);<span class="gris"> -> Récupère tous les bullet points que nous venons de créer.</span></p>
+                    <p><span class="gris">// Actualisation de la pagination</span></p>
+                    <p class="SansEspaceBasBalise"><span class="rouge">function </span><span class="violet">actualiserPagination</span>() &#123;</p>
+                    <p class="EspaceTexte SansEspaceBasBalise"> <span class="violet">bullets</span>.<span class="violet">forEach</span>(<span class="rouge">function</span>(<span class="violet">bullet</span>,<span class="violet"> i</span>) &#123;</p>
+                    <p class="EspaceTexte2 SansEspaceBasBalise"><span class="rouge">if</span> (<span class="violet">i </span><span class="rouge">=== </span><span class="violet">index</span>) &#123;<span class="gris"> -> Compare l'index du bullet point avec l'index de l'image actuellement affichée.</span></p>
+                    <p class="EspaceTexte3 SansEspaceBasBalise"><span class="violet">bullet</span>.<span class="jaune">classList</span>.<span class="violet">add</span>(<span class="vert">"Actif"</span>);<span class="gris"> -> Ajoute la classe CSS Actif au bullet point correspondant.</span></p>
+                    <p class="EspaceTexte2 SansEspaceBasBalise">&#125;<span class="rouge"> else </span>&#123;</p>
+                    <p class="EspaceTexte3 SansEspaceBasBalise"><span class="violet">bullet</span>.<span class="jaune">classList</span>.<span class="violet">remove</span>(<span class="vert">"Actif"</span>);<span class="gris"> -> Retire cette classe aux autres bullet points.</span></p>
+                    <p class="EspaceTexte2 SansEspaceBasBalise">&#125;</p>
+                    <p class="EspaceTexte SansEspaceBasBalise">&#125;);</p>
+                    <p class="SansEspaceBasBalise">&#125;</p>
+                    <p><span class="gris">// Affichage de la slide</span></p>
+                    <p class="SansEspaceBasBalise"><span class="rouge">function</span><span class="violet"> afficherSlide</span>() &#123;<span class="gris"> -> Permet de modifier directement la propriété CSS transform de notre piste depuis JavaScript.</span></p>
+                    <p class="EspaceTexte20px SansEspaceBasBalise"><span class="rouge">track</span>.<span class="jaune">style</span>.<span class="jaune">transform</span> = <span class="vert">`translateX(-</span>$&#123;<span class="violet">index</span> <span class="mauve">*</span> <span class="orange_fonce">800</span>&#125;<span class="vert">px)`</span>;</p>
+                    <p class="EspaceTexte20px SansEspaceBasBalise"><span class="violet">actualiserPagination</span>() &#123;</p>
+                    <p class="SansEspaceHautBalise">&#125;</p>
+                    <p><span class="gris">// Bouton Suivant</span></p>
+                    <p class="SansEspaceBasBalise"><span class="violet">boutonSuivant.addEventListener</span><span class="orange_fonce">(</span><span class="vert">"click"</span>,<span class="rouge"> function</span><span class="orange">()</span><span class="jaune"> &#123;</span></p>
+                    <p class="EspaceTexte SansEspaceBasBalise"><span class="rouge">if</span> (<span class="violet">index</span> <span class="rouge">< </span><span class="violet">slides</span>.<span class="jaune">length</span> <span class="orange_fonce">- 1</span>) <span class="jaune_clair">&#123;</span><span class="gris"> ->  On vérifie que nous ne sommes pas déjà sur la dernière image.</span></p>
+                    <p class="EspaceTexte2 SansEspaceBasBalise"><span class="violet">index</span><span class="rouge">++</span>;<span class="gris"> ->  manière raccourcie d'écrire : index = index + 1;</span></p>
+                    <p class="EspaceTexte SansEspaceBasBalise">&#125;<span class="rouge"> else </span>&#123;</p>
+                    <p class="EspaceTexte2 SansEspaceBasBalise"><span class="violet">index</span> = <span class="orange_fonce">0</span><span class="gris"> ->  Pour revenir à la première image.</span></p>
+                    <p class="EspaceTexte SansEspaceBasBalise"><span class="violet">afficherSlide</span><span class="mauve">()</span>;<span class="gris"> ->  Appelle de la fonction afficherSlide.</span></p>
+                    <p class="EspaceTexte SansEspaceBasBalise"><span class="jaune_clair">&#125;</span></p>
+                    <p><span class="jaune">&#125;</span><span class="orange_fonce">)</span>;</p>
+                    <p><span class="gris">// Bouton Précédent</span></p>
+                    <p class="SansEspaceBasBalise"><span class="violet">boutonPrecedent.addEventListener</span><span class="orange_fonce">(</span><span class="vert">"click"</span>,<span class="rouge"> function</span><span class="orange">()</span><span class="jaune"> &#123;</span></p>
+                    <p class="EspaceTexte SansEspaceBasBalise"><span class="rouge">if</span> (<span class="violet">index</span> <span class="rouge">></span> <span class="orange_fonce">0</span>) <span class="jaune_clair">&#123;</span><span class="gris"> ->  On vérifie que nous ne sommes pas déjà sur la première image.</span></p>
+                    <p class="EspaceTexte2 SansEspaceBasBalise"><span class="violet">index</span><span class="rouge">--</span>;<span class="gris"> ->  manière raccourcie d'écrire : index = index - 1;</span></p>
+                    <p class="EspaceTexte SansEspaceBasBalise">&#125;<span class="rouge"> else </span>&#123;</p>
+                    <p class="EspaceTexte2 SansEspaceBasBalise"><span class="violet">index </span>=<span class="violet"> slides</span>.<span class="jaune">length</span> <span class="orange_fonce">- 1</span>;<span class="jaune_clair">&#123;</span><span class="gris"> ->  Pour revenir à la dernière image.</span></p>
+                    <p class="EspaceTexte SansEspaceBasBalise"><span class="violet">afficherSlide</span><span class="mauve">()</span>;<span class="gris"> ->  Appelle de la fonction afficherSlide.</span></p>
+                    <p class="EspaceTexte SansEspaceBasBalise"><span class="jaune_clair">&#125;</span></p>
+                    <p><span class="jaune">&#125;</span><span class="orange_fonce">)</span>;</p>
+                    <p><span class="gris">// Défilement automatique</span></p>
+                    <p class="SansEspaceBasBalise"><span class="rouge">function</span><span class="violet"> demarrerDefilement</span>() &#123;</p>
+                    <p class="EspaceTexte SansEspaceBasBalise"><span class="violet">clearInterval</span>(<span class="violet">defilementAutomatique</span>);</p>
+                    <p class="EspaceTexte SansEspaceBasBalise"><span class="violet">defilementAutomatique </span><span class="rouge">= </span><span class="violet">setInterval</span>(<span class="rouge">function</span>() &#123;</p>
+                    <p class="EspaceTexte2 SansEspaceBasBalise"><span class="rouge">if</span> (<span class="violet">index</span> <span class="rouge">< </span><span class="violet">slides</span>.<span class="jaune">length</span> <span class="orange_fonce">- 1</span>) <span class="jaune_clair">&#123;</span><span class="gris"> ->  On vérifie que nous ne sommes pas déjà sur la dernière image.</span></p>
+                    <p class="EspaceTexte3 SansEspaceBasBalise"><span class="violet">index</span><span class="rouge">++</span>;<span class="gris"> ->  manière raccourcie d'écrire : index = index + 1;</span></p>
+                    <p class="EspaceTexte2 SansEspaceBasBalise">&#125;<span class="rouge"> else </span>&#123;</p>
+                    <p class="EspaceTexte3 SansEspaceBasBalise"><span class="violet">index</span> = <span class="orange_fonce">0</span><span class="gris"> ->  Pour revenir à la première image.</span></p>
+                    <p class="EspaceTexte2 SansEspaceBasBalise">&#125;</p>
+                    <p class="EspaceTexte2 SansEspaceBasBalise"><span class="violet">afficherSlide</span><span class="mauve">()</span>;<span class="gris"> ->  Appelle de la fonction afficherSlide.</span></p>
+                    <p class="EspaceTexte SansEspaceBasBalise"><span class="jaune_clair">&#125;</span>, <span class="vert">4000</span>);</p>
+                    <p><span class="jaune">&#125;</span></p>
+                    <p><span class="gris">// Initialisation</span></p>
+                    <p><span class="violet">afficherSlide</span>()</p>
+                </div>
+
+
+            </div>
+        </section>
+    </main>
+
+</body>
+</html>

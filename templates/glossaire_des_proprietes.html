@@ -1,0 +1,724 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Glossaire des propriétés</title>
+        <link rel="stylesheet" href="../style.css">
+    </head>
+
+    <body>
+        
+        <header>
+
+            <div class="conteneur_menu">
+
+                <!-- Première ligne : logo -->
+                <div class="ligne_logo">
+
+                    <img src="../images/logo_cerf.jpg" class="logo_cerf" alt="Logo Cerf">
+                    <h1>Cours CSS - Glossaire des propriétés</h1>
+                    <img src="../images/logo_css.png" class="logo-langage-programmation" alt="Logo CSS">
+
+                </div>
+
+                <!-- Ligne séparatrice -->
+                <hr class="separateur_menu">
+
+                <!-- Deuxième ligne : navigation -->
+                <nav class="navigation">
+
+                    <a href="../index.html" class="liens_menu">
+                        Accueil
+                    </a>
+
+                    <div class="menu_deroulant">
+
+                        <a href="cours_html.html" class="liens_menu">
+                            Cours
+                        </a>
+                        
+
+                        <div class="sous_menu">
+
+                            <div class="sous_menu_deroulant">
+
+                                <a href="#" class="lien_categorie">
+                                    Développement
+                                </a>
+
+                                <div class="sous_sous_menu">
+                                    <a href="cours_html.html">HTML</a>
+                                    <a href="cours_css.html">CSS</a>
+                                    <a href="cours_javascript.html">JavaScript</a>
+                                    <a href="cours_python.html">Python</a>
+                                </div>
+
+                            </div>
+
+                            <div class="sous_menu_deroulant">
+
+                                <a href="#" class="lien_categorie">
+                                    Réseaux
+                                </a>
+
+                                <div class="sous_sous_menu">
+                                    <a href="reseaux_1.html">Introduction aux réseaux</a>
+                                    <a href="protocoles.html">Protocoles</a>
+                                </div>
+
+                            </div>
+
+                            <div class="sous_menu_deroulant">
+
+                                <a href="#" class="lien_categorie">
+                                    Systèmes
+                                </a>
+
+                                <div class="sous_sous_menu">
+                                    <a href="windows.html">Windows</a>
+                                    <a href="linux.html">Linux</a>
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </nav>
+
+            </div>
+
+        </header>
+
+        <main> 
+            <section>
+                <table>
+                    <caption>Propriétés de mise en forme du texte</caption>
+                    <thead>
+                        <tr>
+                            <th><strong>Propriété</strong></th>
+                            <th><strong>Description</strong></th>
+                            <th><strong>Exemple</strong></th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><span class="bleu">font-family</span></td>
+                            <td class="cellule_td_aligne_gauche">Polices du texte.</td>
+                            <td class="cellule_td_aligne_gauche"><span class="bleu">font-family</span>: <span class="orange_fonce">Arial, sans-serif</span>;</td>
+                        </tr>
+                        <tr>
+                            <td><span class="bleu">font-size</span></td>
+                            <td class="cellule_td_aligne_gauche">Taille de la police du texte.</td>
+                            <td class="cellule_td_aligne_gauche"><span class="bleu">font-size</span>: <span class="orange_fonce">16px</span>;<br><span class="bleu">font-size</span>: <span class="orange_fonce">120%</span>;<br><span class="bleu">font-size</span>: <span class="orange_fonce">1.2em</span>;</td>
+                        </tr>
+                        <tr>
+                            <td><span class="bleu">text-decoration</span></td>
+                            <td class="cellule_td_aligne_gauche">Style de décoration du texte.</td>
+                            <td class="cellule_td_aligne_gauche"><span class="bleu">text-decoration</span>: <span class="orange_fonce">underline</span>;</td>
+                        </tr>
+                        <tr>
+                            <td><span class="bleu">text-align</span></td>
+                            <td class="cellule_td_aligne_gauche">Alignement du texte.</td>
+                            <td class="cellule_td_aligne_gauche"><span class="bleu">text-align</span>: <span class="orange_fonce">center</span>;</td>
+                        </tr>
+                        <tr>
+                            <td><span class="bleu">font-weight</span></td>
+                            <td class="cellule_td_aligne_gauche">Gras.</td>
+                            <td class="cellule_td_aligne_gauche"><span class="bleu">font-weight</span>: <span class="orange_fonce">bold</span>;<br><span class="bleu">font-weight</span>: <span class="orange_fonce">normal</span>;</td>
+                        </tr>
+                        <tr>
+                            <td><span class="bleu">font-style</span></td>
+                            <td class="cellule_td_aligne_gauche">Italique.</td>
+                            <td class="cellule_td_aligne_gauche"><span class="bleu">font-style</span>: <span class="orange_fonce">italic</span>;<br><span class="bleu">font-style</span>: <span class="orange_fonce">oblique</span>;</td>
+                        </tr>
+                        <tr>
+                            <td><span class="bleu">text-decoration</span></td>
+                            <td class="cellule_td_aligne_gauche">Soulignement, ligne au dessus, barré ou clignotant.</td>
+                            <td class="cellule_td_aligne_gauche"><span class="bleu">text-decoration</span>: <span class="orange_fonce">underline</span>;<br><span class="bleu">text-decoration</span>: <span class="orange_fonce">overline</span>;<br><span class="bleu">text-decoration</span>: <span class="orange_fonce">line-through</span>;<br><span class="bleu">text-decoration</span>: <span class="orange_fonce">blink</span>;<br><span class="bleu">text-decoration</span>: <span class="orange_fonce">none</span>;</td>
+                        </tr>
+                        <tr>
+                            <td><span class="bleu">text-transform</span></td>
+                            <td class="cellule_td_aligne_gauche">Transformation du texte.</td>
+                            <td class="cellule_td_aligne_gauche"><span class="bleu">text-transform</span>: <span class="orange_fonce">uppercase</span>;<br><span class="bleu">text-transform</span>: <span class="orange_fonce">lowercase</span>;<br><span class="bleu">text-transform</span>: <span class="orange_fonce">capitalize</span>;<br><span class="bleu">text-transform</span>: <span class="orange_fonce">none</span>;</td>
+                        </tr>
+                        <tr>
+                            <td><span class="bleu">font-variant</span></td>
+                            <td class="cellule_td_aligne_gauche">Variante de la police de caractères.</td>
+                            <td class="cellule_td_aligne_gauche"><span class="bleu">font-variant</span>: <span class="orange_fonce">small-caps</span>;<br><span class="bleu">font-variant</span>: <span class="orange_fonce">normal</span>;</td>
+                        </tr>
+                        <tr>
+                            <td><span class="bleu">text-align</span></td>
+                            <td class="cellule_td_aligne_gauche">Alignement horizontal du texte.</td>
+                            <td class="cellule_td_aligne_gauche"><span class="bleu">text-align</span>: <span class="orange_fonce">left</span>;<br><span class="bleu">text-align</span>: <span class="orange_fonce">right</span>;<br><span class="bleu">text-align</span>: <span class="orange_fonce">center</span>;<br><span class="bleu">text-align</span>: <span class="orange_fonce">justify</span>;</td>
+                        </tr>
+                        <tr>
+                            <td><span class="bleu">vertical-align</span></td>
+                            <td class="cellule_td_aligne_gauche">Alignement vertical du texte.</td>
+                            <td class="cellule_td_aligne_gauche"><span class="bleu">vertical-align</span>: <span class="orange_fonce">top</span>;<br><span class="bleu">vertical-align</span>: <span class="orange_fonce">middle</span>;<br><span class="bleu">vertical-align</span>: <span class="orange_fonce">bottom</span>;</td>
+                        </tr>
+                        <tr>
+                            <td><span class="bleu">line-height</span></td>
+                            <td class="cellule_td_aligne_gauche">Hauteur de ligne du texte.</td>
+                            <td class="cellule_td_aligne_gauche"><span class="bleu">line-height</span>: <span class="orange_fonce">1.5</span>;<br><span class="bleu">line-height</span>: <span class="orange_fonce">150%</span>;<br><span class="bleu">line-height</span>: <span class="orange_fonce">24px</span>;</td>
+                        </tr>
+                        <tr>
+                            <td><span class="bleu">text-shadow</span></td>
+                            <td class="cellule_td_aligne_gauche">Ombre portée par le texte.</td>
+                            <td class="cellule_td_aligne_gauche"><span class="bleu">text-shadow</span>: <span class="orange_fonce">2px 2px 4px rgba(0, 0, 0, 0.5)</span>;</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <table>
+                    <caption>Propriétés de couleur et de fond</caption>
+                    <thead>
+                        <tr>
+                            <th><strong>Propriété</strong></th>
+                            <th><strong>Description</strong></th>
+                            <th><strong>Exemple</strong></th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><span class="bleu">color</span></td>
+                            <td class="cellule_td_aligne_gauche">Couleur du texte.</td>
+                            <td class="cellule_td_aligne_gauche"><span class="bleu">color</span>: <span class="orange_fonce">#ff0000</span>;<br><span class="bleu">color</span>: <span class="orange_fonce">rgb(255, 0, 0)</span>;<br><span class="bleu">color</span>: <span class="orange_fonce">red</span>;</td>
+                        </tr>
+                        <tr>
+                            <td><span class="bleu">background-color</span></td>
+                            <td class="cellule_td_aligne_gauche">Couleur de fond.</td>
+                            <td class="cellule_td_aligne_gauche"><span class="bleu">background-color</span>: <span class="orange_fonce">#00ff00</span>;<br><span class="bleu">background-color</span>: <span class="orange_fonce">rgb(0, 255, 0)</span>;<br><span class="bleu">background-color</span>: <span class="orange_fonce">green</span>;</td>
+                        </tr>
+                        <tr>
+                            <td><span class="bleu">background-image</span></td>
+                            <td class="cellule_td_aligne_gauche">Image de fond.</td>
+                            <td class="cellule_td_aligne_gauche"><span class="bleu">background-image</span>: <span class="orange_fonce">url('image.jpg')</span>;</td>
+                        </tr>
+                        <tr>
+                            <td><span class="bleu">background-repeat</span></td>
+                            <td class="cellule_td_aligne_gauche">Répétition de l'image de fond.</td>
+                            <td class="cellule_td_aligne_gauche"><span class="bleu">background-repeat</span>: <span class="orange_fonce">repeat</span>;<br><span class="bleu">background-repeat</span>: <span class="orange_fonce">no-repeat</span>;<br><span class="bleu">background-repeat</span>: <span class="orange_fonce">repeat-x</span>;<br><span class="bleu">background-repeat</span>: <span class="orange_fonce">repeat-y</span>;</td>
+                        </tr>
+                        <tr>
+                            <td><span class="bleu">background-position</span></td>
+                            <td class="cellule_td_aligne_gauche">Position de l'image de fond.</td>
+                            <td class="cellule_td_aligne_gauche"><span class="bleu">background-position</span>: <span class="orange_fonce">top left</span>;<br><span class="bleu">background-position</span>: <span class="orange_fonce">center center</span>;<br><span class="bleu">background-position</span>: <span class="orange_fonce">bottom right</span>;</td>
+                        </tr>
+                        <tr>
+                            <td><span class="bleu">background-size</span></td>
+                            <td class="cellule_td_aligne_gauche">Taille de l'image de fond.</td>
+                            <td class="cellule_td_aligne_gauche"><span class="bleu">background-size</span>: <span class="orange_fonce">cover</span>;<br><span class="bleu">background-size</span>: <span class="orange_fonce">contain</span>;<br><span class="bleu">background-size</span>: <span class="orange_fonce">100px 200px</span>;</td>
+                        </tr>
+                        <tr>
+                            <td><span class="bleu">background-attachment</span></td>
+                            <td class="cellule_td_aligne_gauche">Fixation de l'image de fond.</td>
+                            <td class="cellule_td_aligne_gauche"><span class="bleu">background-attachment</span>: <span class="orange_fonce">scroll</span>;<br><span class="bleu">background-attachment</span>: <span class="orange_fonce">fixed</span>;</td>
+                        </tr>
+                        <tr>
+                            <td><span class="bleu">opacity</span></td>
+                            <td class="cellule_td_aligne_gauche">Opacité de l'élément.</td>
+                            <td class="cellule_td_aligne_gauche"><span class="bleu">opacity</span>: <span class="orange_fonce">0.5</span>;</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <table>
+                    <caption>Propriétés de mise en page</caption>
+                    <thead>
+                        <tr>
+                            <th><strong>Propriété</strong></th>
+                            <th><strong>Description</strong></th>
+                            <th><strong>Exemple</strong></th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><span class="bleu">width</span></td>
+                            <td class="cellule_td_aligne_gauche">Largeur de l'élément.</td>
+                            <td class="cellule_td_aligne_gauche"><span class="bleu">width</span>: <span class="orange_fonce">200px</span>;<br><span class="bleu">width</span>: <span class="orange_fonce">50%</span>;</td>
+                        </tr>
+                        <tr>
+                            <td><span class="bleu">height</span></td>
+                            <td class="cellule_td_aligne_gauche">Hauteur de l'élément.</td>
+                            <td class="cellule_td_aligne_gauche"><span class="bleu">height</span>: <span class="orange_fonce">100px</span>;<br><span class="bleu">height</span>: <span class="orange_fonce">50%</span>;</td>
+                        </tr>
+                        <tr>
+                            <td><span class="bleu">min-width</span></td>
+                            <td class="cellule_td_aligne_gauche">Largeur minimale de l'élément.</td>
+                            <td class="cellule_td_aligne_gauche"><span class="bleu">min-width</span>: <span class="orange_fonce">100px</span>;<br><span class="bleu">min-width</span>: <span class="orange_fonce">20%</span>;</td>
+                        </tr>
+                        <tr>
+                            <td><span class="bleu">max-width</span></td>
+                            <td class="cellule_td_aligne_gauche">Largeur maximale de l'élément.</td>
+                            <td class="cellule_td_aligne_gauche"><span class="bleu">max-width</span>: <span class="orange_fonce">500px</span>;<br><span class="bleu">max-width</span>: <span class="orange_fonce">80%</span>;</td>
+                        </tr>
+                        <tr>
+                            <td><span class="bleu">min-height</span></td>
+                            <td class="cellule_td_aligne_gauche">Hauteur minimale de l'élément.</td>
+                            <td class="cellule_td_aligne_gauche"><span class="bleu">min-height</span>: <span class="orange_fonce">50px</span>;<br><span class="bleu">min-height</span>: <span class="orange_fonce">10%</span>;</td>
+                        </tr>
+                        <tr>
+                            <td><span class="bleu">max-height</span></td>
+                            <td class="cellule_td_aligne_gauche">Hauteur maximale de l'élément.</td>
+                            <td class="cellule_td_aligne_gauche"><span class="bleu">max-height</span>: <span class="orange_fonce">300px</span>;<br><span class="bleu">max-height</span>: <span class="orange_fonce">70%</span>;</td>
+                        </tr>
+                        <tr>
+                            <td><span class="bleu">margin</span></td>
+                            <td class="cellule_td_aligne_gauche">Marge autour de l'élément.</td>
+                            <td class="cellule_td_aligne_gauche"><span class="bleu">margin</span>: <span class="orange_fonce">10px</span>;<br><span class="bleu">margin</span>: <span class="orange_fonce">10px 20px</span>;<br><span class="bleu">margin</span>: <span class="orange_fonce">10px 20px 30px 40px</span>;</td>
+                        </tr>
+                        <tr>
+                            <td><span class="bleu">margin-top</span></td>
+                            <td class="cellule_td_aligne_gauche">Marge supérieure de l'élément.</td>
+                            <td class="cellule_td_aligne_gauche"><span class="bleu">margin-top</span>: <span class="orange_fonce">10px</span>;</td>
+                        </tr>
+                        <tr>
+                            <td><span class="bleu">margin-bottom</span></td>
+                            <td class="cellule_td_aligne_gauche">Marge inférieure de l'élément.</td>
+                            <td class="cellule_td_aligne_gauche"><span class="bleu">margin-bottom</span>: <span class="orange_fonce">10px</span>;</td>
+                        </tr>
+                        <tr>
+                            <td><span class="bleu">margin-right</span></td>
+                            <td class="cellule_td_aligne_gauche">Marge droite de l'élément.</td>
+                            <td class="cellule_td_aligne_gauche"><span class="bleu">margin-right</span>: <span class="orange_fonce">10px</span>;</td>
+                        </tr>
+                        <tr>
+                            <td><span class="bleu">margin-left</span></td>
+                            <td class="cellule_td_aligne_gauche">Marge gauche de l'élément.</td>
+                            <td class="cellule_td_aligne_gauche"><span class="bleu">margin-left</span>: <span class="orange_fonce">10px</span>;</td>
+                        </tr>
+                        <tr>
+                            <td><span class="bleu">padding</span></td>
+                            <td class="cellule_td_aligne_gauche">Espacement intérieur de l'élément.</td>
+                            <td class="cellule_td_aligne_gauche"><span class="bleu">padding</span>: <span class="orange_fonce">10px</span>;<br><span class="bleu">padding</span>: <span class="orange_fonce">10px 20px</span>;<br><span class="bleu">padding</span>: <span class="orange_fonce">10px 20px 30px 40px</span>;</td>
+                        </tr>
+                        <tr>
+                            <td><span class="bleu">padding-top</span></td>
+                            <td class="cellule_td_aligne_gauche">Espacement intérieur supérieur de l'élément.</td>
+                            <td class="cellule_td_aligne_gauche"><span class="bleu">padding-top</span>: <span class="orange_fonce">10px</span>;</td>
+                        </tr>
+                        <tr>
+                            <td><span class="bleu">padding-bottom</span></td>
+                            <td class="cellule_td_aligne_gauche">Espacement intérieur inférieur de l'élément.</td>
+                            <td class="cellule_td_aligne_gauche"><span class="bleu">padding-bottom</span>: <span class="orange_fonce">10px</span>;</td>
+                        </tr>
+                        <tr>
+                            <td><span class="bleu">padding-right</span></td>
+                            <td class="cellule_td_aligne_gauche">Espacement intérieur droit de l'élément.</td>
+                            <td class="cellule_td_aligne_gauche"><span class="bleu">padding-right</span>: <span class="orange_fonce">10px</span>;</td>
+                        </tr>
+                        <tr>
+                            <td><span class="bleu">padding-left</span></td>
+                            <td class="cellule_td_aligne_gauche">Espacement intérieur gauche de l'élément.</td>
+                            <td class="cellule_td_aligne_gauche"><span class="bleu">padding-left</span>: <span class="orange_fonce">10px</span>;</td>
+                        </tr>
+                        <tr>
+                            <td><span class="bleu">border</span></td>
+                            <td class="cellule_td_aligne_gauche">Bordure de l'élément.</td>
+                            <td class="cellule_td_aligne_gauche"><span class="bleu">border</span>: <span class="orange_fonce">1px solid #000000</span>;</td>
+                        </tr>
+                        <tr>
+                            <td><span class="bleu">border-color</span></td>
+                            <td class="cellule_td_aligne_gauche">Couleur de la bordure.</td>
+                            <td class="cellule_td_aligne_gauche"><span class="bleu">border-color</span>: <span class="orange_fonce">#ff0000</span>;<br><span class="bleu">border-color</span>: <span class="orange_fonce">rgb(255, 0, 0)</span>;<br><span class="bleu">border-color</span>: <span class="orange_fonce">red</span>;</td>
+                        </tr>
+                        <tr>
+                            <td><span class="bleu">border-width</span></td>
+                            <td class="cellule_td_aligne_gauche">Largeur de la bordure.</td>
+                            <td class="cellule_td_aligne_gauche"><span class="bleu">border-width</span>: <span class="orange_fonce">2px</span>;</td>
+                        </tr>
+                        <tr>
+                            <td><span class="bleu">border-style</span></td>
+                            <td class="cellule_td_aligne_gauche">Style de la bordure.</td>
+                            <td class="cellule_td_aligne_gauche"><span class="bleu">border-style</span>: <span class="orange_fonce">solid</span>;<br><span class="bleu">border-style</span>: <span class="orange_fonce">dashed</span>;<br><span class="bleu">border-style</span>: <span class="orange_fonce">dotted</span>;<br><span class="bleu">border-style</span>: <span class="orange_fonce">double</span>;<br><span class="bleu">border-style</span>: <span class="orange_fonce">groove</span>;<br><span class="bleu">border-style</span>: <span class="orange_fonce">ridge</span>;<br><span class="bleu">border-style</span>: <span class="orange_fonce">inset</span>;<br><span class="bleu">border-style</span>: <span class="orange_fonce">outset</span>;</td>
+                        </tr>
+                        <tr>
+                            <td><span class="bleu">border-radius</span></td>
+                            <td class="cellule_td_aligne_gauche">Arrondi des coins de la bordure.</td>
+                            <td class="cellule_td_aligne_gauche"><span class="bleu">border-radius</span>: <span class="orange_fonce">10px</span>;<br><span class="bleu">border-radius</span>: <span class="orange_fonce">50%</span>;</td>
+                        </tr>
+                        <tr>
+                            <td><span class="bleu">box-shadow</span></td>
+                            <td class="cellule_td_aligne_gauche">Ombre portée par l'élément.</td>
+                            <td class="cellule_td_aligne_gauche"><span class="bleu">box-shadow</span>: <span class="orange_fonce">2px 2px 4px rgba(0, 0, 0, 0.5)</span>;</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <table>
+                    <caption>Propriétés de positionnement et d'affichage</caption>
+                    <tbody>
+                        <tr>
+                            <td><span class="bleu">display</span></td>
+                            <td class="cellule_td_aligne_gauche">Type d'affichage de l'élément.</td>
+                            <td class="cellule_td_aligne_gauche"><span class="bleu">display</span>: <span class="orange_fonce">block</span>;<br><span class="bleu">display</span>: <span class="orange_fonce">inline</span>;<br><span class="bleu">display</span>: <span class="orange_fonce">inline-block</span>;<br><span class="bleu">display</ span>: < span class="orange_fonce" > none </ span > ; </ td >
+                        </tr>
+                        <tr>
+                            <td><span class="bleu">visibility</span></td>
+                            <td class="cellule_td_aligne_gauche">Visibilité de l'élément.</td>
+                            <td class="cellule_td_aligne_gauche"><span class="bleu">visibility</span>: <span class="orange_fonce">visible</span>;<br><span class="bleu">visibility</span>: <span class="orange_fonce">hidden</span>;</td>
+                        </tr>
+                        <tr>
+                            <td><span class="bleu">clip</span></td>
+                            <td class="cellule_td_aligne_gauche">Zone de clipper de l'élément.</td>
+                            <td class="cellule_td_aligne_gauche"><span class="bleu">clip</span>: <span class="orange_fonce">rect(0px, 0px, 0px, 0px)</span>;</td>
+                        </tr>
+                        <tr>
+                            <td><span class="bleu">overflow</span></td>
+                            <td class="cellule_td_aligne_gauche">Gestion du débordement de l'élément.</td>
+                            <td class="cellule_td_aligne_gauche"><span class="bleu">overflow</span>: <span class="orange_fonce">visible</span>;<br><span class="bleu">overflow</span>: <span class="orange_fonce">hidden</span>;<br><span class="bleu">overflow</span>: <span class="orange_fonce">scroll</span>;<br><span class="bleu">overflow</span>: <span class="orange_fonce">auto</span>;</td>
+                        </tr>
+                        <tr>
+                            <td><span class="bleu">float</span></td>
+                            <td class="cellule_td_aligne_gauche">Positionnement flottant de l'élément.</td>
+                            <td class="cellule_td_aligne_gauche"><span class="bleu">float</span>: <span class="orange_fonce">left</span>;<br><span class="bleu">float</span>: <span class="orange_fonce">right</span>;<br><span class="bleu">float</span>: <span class="orange_fonce">none</span>;</td>
+                        </tr>
+                       <tr>
+                            <td><span class="bleu">clear</span></td>
+                            <td class="cellule_td_aligne_gauche">Annulation du flottement de l'élément.</td>
+                            <td class="cellule_td_aligne_gauche"><span class="bleu">clear</span>: <span class="orange_fonce">left</span>;<br><span class="bleu">clear</span>: <span class="orange_fonce">right</span>;<br><span class="bleu">clear</span>: <span class="orange_fonce">both</span>;<br><span class="bleu">clear</span>: <span class="orange_fonce">none</span>;</td>
+                        </tr>
+                        <tr>
+                            <td><span class="bleu">position</span></td>
+                            <td class="cellule_td_aligne_gauche">Méthode de positionnement de l'élément.</td>
+                            <td class="cellule_td_aligne_gauche"><span class="bleu">position</span>: <span class="orange_fonce">static</span>;<br><span class="bleu">position</span>: <span class="orange_fonce">relative</span>;<br><span class="bleu">position</span>: <span class="orange_fonce">absolute</span>;<br><span class="bleu">position</span>: <span class="orange_fonce">fixed</span>;</td>
+                        </tr>
+                        <tr>
+                            <td><span class="bleu">top</span></td>
+                            <td class="cellule_td_aligne_gauche">Position verticale de l'élément.</td>
+                            <td class="cellule_td_aligne_gauche"><span class="bleu">top</span>: <span class="orange_fonce">10px</span>;<br><span class="bleu">top</span>: <span class="orange_fonce">50%</span>;</td>
+                        </tr>
+                        <tr>
+                            <td><span class="bleu">bottom</span></td>
+                            <td class="cellule_td_aligne_gauche">Position verticale de l'élément.</td>
+                            <td class="cellule_td_aligne_gauche"><span class="bleu">bottom</span>: <span class="orange_fonce">10px</span>;<br><span class="bleu">bottom</span>: <span class="orange_fonce">50%</span>;</td>
+                        </tr>
+                        <tr>
+                            <td><span class="bleu">left</span></td>
+                            <td class="cellule_td_aligne_gauche">Position horizontale de l'élément.</td>
+                            <td class="cellule_td_aligne_gauche"><span class="bleu">left</span>: <span class="orange_fonce">10px</span>;<br><span class="bleu">left</span>: <span class="orange_fonce">50%</span>;</td>
+                        </tr>
+                        <tr>
+                            <td><span class="bleu">right</span></td>
+                            <td class="cellule_td_aligne_gauche">Position horizontale de l'élément.</td>
+                            <td class="cellule_td_aligne_gauche"><span class="bleu">right</span>: <span class="orange_fonce">10px</span>;<br><span class="bleu">right</span>: <span class="orange_fonce">50%</span>;</td>
+                        </tr>
+                        <tr>
+                            <td><span class="bleu">z-index</span></td>
+                            <td class="cellule_td_aligne_gauche">Ordre d'empilement de l'élément.</td>
+                            <td class="cellule_td_aligne_gauche"><span class="bleu">z-index</span>: <span class="orange_fonce">1</span>;<br><span class="bleu">z-index</span>: <span class="orange_fonce">10</span>;<br><span class="bleu">z-index</span>: <span class="orange_fonce">100</span>;</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <table>
+                    <caption>Propriétes des listes</caption>
+                    <thead>
+                        <tr>
+                            <th><strong>Propriété</strong></th>
+                            <th><strong>Description</strong></th>
+                            <th><strong>Exemple</strong></th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><span class="bleu">list-style-type</span></td>
+                            <td class="cellule_td_aligne_gauche">Type de puce pour les listes.</td>
+                            <td class="cellule_td_aligne_gauche"><span class="bleu">list-style-type</span>: <span class="orange_fonce">disc</span>;<br><span class="bleu">list-style-type</span>: <span class="orange_fonce">circle</span>;<br><span class="bleu">list-style-type</span>: <span class="orange_fonce">square</span>;<br><span class="bleu">list-style-type</span>: <span class="orange_fonce">decimal</span>;<br><span class="bleu">list-style-type</span>: <span class="orange_fonce">lower-roman</span>;<br><span class="bleu">list-style-type</span>: <span class="orange_fonce">upper-roman</span>;</td>
+                        </tr>
+                        <tr>
+                            <td><span class="bleu">list-style-image</span></td>
+                            <td class="cellule_td_aligne_gauche">Image de puce pour les listes.</td>
+                            <td class="cellule_td_aligne_gauche"><span class="bleu">list-style-image</span>: <span class="orange_fonce">url('puce.png')</span>;</td>
+                        </tr>
+                        <tr>
+                            <td><span class="bleu">list-style-position</span></td>
+                            <td class="cellule_td_aligne_gauche">Position de la puce pour les listes.</td>
+                            <td class="cellule_td_aligne_gauche"><span class="bleu">list-style-position</span>: <span class="orange_fonce">inside</span>;<br><span class="bleu">list-style-position</span>: <span class="orange_fonce">outside</span>;</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <table>
+                    <caption>Propriétés de tableau</caption>
+                    <thead>
+                        <tr>
+                            <th><strong>Propriété</strong></th>
+                            <th><strong>Description</strong></th>
+                            <th><strong>Exemple</strong></th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><span class="bleu">border-collapse</span></td>
+                            <td class="cellule_td_aligne_gauche">Fusion des bordures du tableau.</td>
+                            <td class="cellule_td_aligne_gauche"><span class="bleu">border-collapse</span>: <span class="orange_fonce">collapse</span>;<br><span class="bleu">border-collapse</span>: <span class="orange_fonce">separate</span>;</td>
+                        </tr>
+                        <tr>
+                            <td><span class="bleu">border-spacing</span></td>
+                            <td class="cellule_td_aligne_gauche">Espacement entre les cellules du tableau.</td>
+                            <td class="cellule_td_aligne_gauche"><span class="bleu">border-spacing</span>: <span class="orange_fonce">10px 5px</span>;</td>
+                        </tr>
+                        <tr>
+                            <td><span class="bleu">table-layout</span></td>
+                            <td class="cellule_td_aligne_gauche">Disposition du tableau.</td>
+                            <td class="cellule_td_aligne_gauche"><span class="bleu">table-layout</span>: <span class="orange_fonce">auto</span>;<br><span class="bleu">table-layout</span>: <span class="orange_fonce">fixed</span>;</td>
+                        </tr>
+                        <tr>
+                            <td><span class="bleu">caption-side</span></td>
+                            <td class="cellule_td_aligne_gauche">Position de la légende du tableau.</td>
+                            <td class="cellule_td_aligne_gauche"><span class="bleu">caption-side</span>: <span class="orange_fonce">top</span>;<br><span class="bleu">caption-side</span>: <span class="orange_fonce">bottom</span>;</td>
+                        </tr>
+                        <tr>
+                            <td><span class="bleu">empty-cells</span></td>
+                            <td class="cellule_td_aligne_gauche">Affichage des cellules vides du tableau.</td>
+                            <td class="cellule_td_aligne_gauche"><span class="bleu">empty-cells</span>: <span class="orange_fonce">show</span>;<br><span class="bleu">empty-cells</span>: <span class="orange_fonce">hide</span>;</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <table>
+                    <caption>Propriétés de transition et d'animation</caption>
+                    <thead>
+                        <tr>
+                            <th><strong>Propriété</strong></th>
+                            <th><strong>Description</strong></th>
+                            <th><strong>Exemple</strong></th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><span class="bleu">transition</span></td>
+                            <td class="cellule_td_aligne_gauche">Transition entre deux états d'un élément.</td>
+                            <td class="cellule_td_aligne_gauche"><span class="bleu">transition</span>: <span class="orange_fonce">all 0.3s ease-in-out</span>;</td>
+                        </tr>
+                        <tr>
+                            <td><span class="bleu">animation</span></td>
+                            <td class="cellule_td_aligne_gauche">Animation d'un élément.</td>
+                            <td class="cellule_td_aligne_gauche"><span class="bleu">animation</span>: <span class="orange_fonce">slidein 2s infinite</span>;</td>
+                        </tr>
+                        <tr>
+                            <td><span class="bleu">cursor</span></td>
+                            <td class="cellule_td_aligne_gauche">Curseur de la souris sur l'élément.</td>
+                            <td class="cellule_td_aligne_gauche"><span class="bleu">cursor</span>: <span class="orange_fonce">pointer</span>;</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <table>
+                    <caption>Propriétés de Flexbox</caption>
+                    <thead>
+                        <tr>
+                            <th><strong>Propriété</strong></th>
+                            <th><strong>Description</strong></th>
+                            <th><strong>Exemple</strong></th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><span class="bleu">display</span></td>
+                            <td class="cellule_td_aligne_gauche">Type d'affichage de l'élément.</td>
+                            <td class="cellule_td_aligne_gauche"><span class="bleu">display</span>: <span class="orange_fonce">flex</span>;<br><span class="bleu">display</span>: <span class="orange_fonce">inline-flex</span>;</td>
+                        </tr>
+                        <tr>
+                            <td><span class="bleu">flex-direction</span></td>
+                            <td class="cellule_td_aligne_gauche">Direction des éléments flexibles.</td>
+                            <td class="cellule_td_aligne_gauche"><span class="bleu">flex-direction</span>: <span class="orange_fonce">row</span>;<br><span class="bleu">flex-direction</span>: <span class="orange_fonce">column</span>;</td>
+                        </tr>
+                        <tr>
+                            <td><span class="bleu">flex-wrap</span></td>
+                            <td class="cellule_td_aligne_gauche">Renvoi des éléments flexibles à la ligne suivante.</td>
+                            <td class="cellule_td_aligne_gauche"><span class="bleu">flex-wrap</span>: <span class="orange_fonce">nowrap</span>;<br><span class="bleu">flex-wrap</span>: <span class="orange_fonce">wrap</span>;</td>
+                        </tr>
+                        <tr>
+                            <td><span class="bleu">justify-content</span></td>
+                            <td class="cellule_td_aligne_gauche">Alignement des éléments flexibles sur l'axe principal.</td>
+                            <td class="cellule_td_aligne_gauche"><span class="bleu">justify-content</span>: <span class="orange_fonce">flex-start</span>;<br><span class="bleu">justify-content</span>: <span class="orange_fonce">flex-end</span>;<br><span class="bleu">justify-content</span>: <span class="orange_fonce">center</span>;<br><span class="bleu">justify-content</span>: <span class="orange_fonce">space-between</span>;<br><span class="bleu">justify-content</span>: <span class="orange_fonce">space-around</span>;</td>
+                        </tr>
+                        <tr>
+                            <td><span class="bleu">align-items</span></td>
+                            <td class="cellule_td_aligne_gauche">Alignement des éléments flexibles sur l'axe transversal.</td>
+                            <td class="cellule_td_aligne_gauche"><span class="bleu">align-items</span>: <span class="orange_fonce">flex-start</span>;<br><span class="bleu">align-items</span>: <span class="orange_fonce">flex-end</span>;<br><span class="bleu">align-items</span>: <span class="orange_fonce">center</span>;<br><span class="bleu">align-items</span>: <span class="orange_fonce">baseline</span>;<br><span class="bleu">align-items</span>: <span class="orange_fonce">stretch</span>;</td>
+                        </tr>
+                        <tr>
+                            <td><span class="bleu">align-content</span></td>
+                            <td class="cellule_td_aligne_gauche">Alignement des lignes d'éléments flexibles sur l'axe transversal.</td>
+                            <td class="cellule_td_aligne_gauche"><span class="bleu">align-content</span>: <span class="orange_fonce">flex-start</span>;<br><span class="bleu">align-content</span>: <span class="orange_fonce">flex-end</span>;<br><span class="bleu">align-content</span>: <span class="orange_fonce">center</span>;<br><span class="bleu">align-content</span>: <span class="orange_fonce">space-between</span>;<br><span class="bleu">align-content</span>: <span class="orange_fonce">space-around</span>;<br><span class="bleu">align-content</span>: <span class="orange_fonce">stretch</span>;</td>
+                        </tr>
+                        <tr>
+                            <td><span class="bleu">order</span></td>
+                            <td class="cellule_td_aligne_gauche">Ordre d'affichage des éléments flexibles.</td>
+                            <td class="cellule_td_aligne_gauche"><span class="bleu">order</span>: <span class="orange_fonce">1</span>;<br><span class="bleu">order</span>: <span class="orange_fonce">2</span>;<br><span class="bleu">order</span>: <span class="orange_fonce">3</span>;</td>
+                        </tr>
+                        <tr>
+                            <td><span class="bleu">flex-grow</span></td>
+                            <td class="cellule_td_aligne_gauche">Croissance des éléments flexibles.</td>
+                            <td class="cellule_td_aligne_gauche"><span class="bleu">flex-grow</span>: <span class="orange_fonce">1</span>;<br><span class="bleu">flex-grow</span>: <span class="orange_fonce">2</span>;<br><span class="bleu">flex-grow</span>: <span class="orange_fonce">3</span>;</td>
+                        </tr>
+                        <tr>
+                            <td><span class="bleu">flex-shrink</span></td>
+                            <td class="cellule_td_aligne_gauche">Réduction des éléments flexibles.</td>
+                            <td class="cellule_td_aligne_gauche"><span class="bleu">flex-shrink</span>: <span class="orange_fonce">1</span>;<br><span class="bleu">flex-shrink</span>: <span class="orange_fonce">2</span>;<br><span class="bleu">flex-shrink</span>: <span class="orange_fonce">3</span>;</td>
+                        </tr>
+                        <tr>
+                            <td><span class="bleu">flex-basis</span></td>
+                            <td class="cellule_td_aligne_gauche">Taille initiale des éléments flexibles.</td>
+                            <td class="cellule_td_aligne_gauche"><span class="bleu">flex-basis</span>: <span class="orange_fonce">auto</span>;<br><span class="bleu">flex-basis</span>: <span class="orange_fonce">100px</span>;<br><span class="bleu">flex-basis</span>: <span class="orange_fonce">50%</span>;</td>
+                        </tr>
+                        <tr>
+                            <td><span class="bleu">flex</span></td>
+                            <td class="cellule_td_aligne_gauche">Propriété raccourcie pour flex-grow, flex-shrink et flex-basis.</td>
+                            <td class="cellule_td_aligne_gauche"><span class="bleu">flex</span>: <span class="orange_fonce">1 1 auto</span>;<br><span class="bleu">flex</span>: <span class="orange_fonce">2 2 100px</span>;<br><span class="bleu">flex</span>: <span class="orange_fonce">3 3 50%</span>;</td>
+                        </tr>
+                        <tr>
+                            <td><span class="bleu">align-self</span></td>
+                            <td class="cellule_td_aligne_gauche">Alignement individuel d'un élément flexible.</td>
+                            <td class="cellule_td_aligne_gauche"><span class="bleu">align-self</span>: <span class="orange_fonce">auto</span>;<br><span class="bleu">align-self</span>: <span class="orange_fonce">flex-start</span>;<br><span class="bleu">align-self</span>: <span class="orange_fonce">flex-end</span>;<br><span class="bleu">align-self</span>: <span class="orange_fonce">center</span>;<br><span class="bleu">align-self</span>: <span class="orange_fonce">baseline</span>;<br><span class="bleu">align-self</span>: <span class="orange_fonce">stretch</span>;</td>
+                        </tr>
+                        <tr>
+                            <td><span class="bleu">gap</span></td>
+                            <td class="cellule_td_aligne_gauche">Espacement entre les éléments flexibles.</td>
+                            <td class="cellule_td_aligne_gauche"><span class="bleu">gap</span>: <span class="orange_fonce">10px</span>;<br><span class="bleu">gap</span>: <span class="orange_fonce">20px</span>;<br><span class="bleu">gap</span>: <span class="orange_fonce">30px</span>;</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <table>
+                    <caption>Propriétés de Grid</caption>
+                    <thead>
+                        <tr>
+                            <th><strong>Propriété</strong></th>
+                            <th><strong>Description</strong></th>
+                            <th><strong>Exemple</strong></th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><span class="bleu">grid-template-columns</span></td>
+                            <td class="cellule_td_aligne_gauche">Définition des colonnes de la grille.</td>
+                            <td class="cellule_td_aligne_gauche"><span class="bleu">grid-template-columns</span>: <span class="orange_fonce">100px 200px 300px</span>;<br><span class="bleu">grid-template-columns</span>: <span class="orange_fonce">1fr 2fr 3fr</span>;</td>
+                        </tr>
+                        <tr>
+                            <td><span class="bleu">grid-template-rows</span></td>
+                            <td class="cellule_td_aligne_gauche">Définition des lignes de la grille.</td>
+                            <td class="cellule_td_aligne_gauche"><span class="bleu">grid-template-rows</span>: <span class="orange_fonce">100px 200px 300px</span>;<br><span class="bleu">grid-template-rows</span>: <span class="orange_fonce">1fr 2fr 3fr</span>;</td>
+                        </tr>
+                        <tr>
+                            <td><span class="bleu">grid-gap</span></td>
+                            <td class="cellule_td_aligne_gauche">Espacement entre les cellules de la grille.</td>
+                            <td class="cellule_td_aligne_gauche"><span class="bleu">grid-gap</span>: <span class="orange_fonce">10px</span>;<br><span class="bleu">grid-gap</span>: <span class="orange_fonce">20px</span>;</td>
+                        </tr>
+                        <tr>
+                            <td><span class="bleu">justify-items</span></td>
+                            <td class="cellule_td_aligne_gauche">Alignement horizontal des éléments dans la grille.</td>
+                            <td class="cellule_td_aligne_gauche"><span class="bleu">justify-items</span>: <span class="orange_fonce">start</span>;<br><span class="bleu">justify-items</span>: <span class="orange_fonce">end</span>;<br><span class="bleu">justify-items
+                            </span>: <span class="orange_fonce">center</span>;<br><span class="bleu">justify-items</span>: <span class="orange_fonce">stretch</span>;</td>
+                        </tr>
+                        <tr>
+                            <td><span class="bleu">align-items</span></td>
+                            <td class="cellule_td_aligne_gauche">Alignement vertical des éléments dans la grille.</td>
+                            <td class="cellule_td_aligne_gauche"><span class="bleu">align-items</span>: <span class="orange_fonce">start</span>;<br><span class="bleu">align-items</span>: <span class="orange_fonce">end</span>;<br><span class="bleu">align-items</span>: <span class="orange_fonce">center</span>;<br><span class="bleu">align-items</span>: <span class="orange_fonce">stretch</span>;</td>
+                        </tr>
+                        <tr>
+                            <td><span class="bleu">justify-content</span></td>
+                            <td class="cellule_td_aligne_gauche">Alignement horizontal de la grille dans son conteneur.</td>
+                            <td class="cellule_td_aligne_gauche"><span class="bleu">justify-content</span>: <span class="orange_fonce">start</span>;<br><span class="bleu">justify-content</span>: <span class="orange_fonce">end</span>;<br><span class="bleu">justify-content</span>: <span class="orange_fonce">center</span>;<br><span class="bleu">justify-content</span>: <span class="orange_fonce">space-between</span>;<br><span class="bleu">justify-content</span>: <span class="orange_fonce">space-around</span>;</td>
+                        </tr>
+                        <tr>
+                            <td><span class="bleu">align-content</span></td>
+                            <td class="cellule_td_aligne_gauche">Alignement vertical de la grille dans son conteneur.</td>
+                            <td class="cellule_td_aligne_gauche"><span class="bleu">align-content</span>: <span class="orange_fonce">start</span>;<br><span class="bleu">align-content</span>: <span class="orange_fonce">end</span>;<br><span class="bleu">align-content</span>: <span class="orange_fonce">center</span>;<br><span class="bleu">align-content</span>: <span class="orange_fonce">space-between</span>;<br><span class="bleu">align-content</span>: <span class="orange_fonce">space-around</span>;</td>
+                        </tr>
+                        <tr>
+                            <td><span class="bleu">grid-auto-flow</span></td>
+                            <td class="cellule_td_aligne_gauche">Définition de l'ordre automatique des éléments dans la grille.</td>
+                            <td class="cellule_td_aligne_gauche"><span class="bleu">grid-auto-flow</span>: <span class="orange_fonce">row</span>;<br><span class="bleu">grid-auto-flow</span>: <span class="orange_fonce">column</span>;<br><span class="bleu">grid-auto-flow</span>: <span class="orange_fonce">dense</span>;</td>
+                        </tr>
+                        <tr>
+                            <td><span class="bleu">grid-template-areas</span></td>
+                            <td class="cellule_td_aligne_gauche">Définition des zones de la grille.</td>
+                            <td class="cellule_td_aligne_gauche"><span class="bleu">grid-template-areas</span>: <span class="orange_fonce">"header header header" "sidebar content content" "footer footer footer"</span>;</td>
+                        </tr>
+                        <tr>
+                            <td><span class="bleu">grid-area</span></td>
+                            <td class="cellule_td_aligne_gauche">Affectation d'un élément à une zone de la grille.</td>
+                            <td class="cellule_td_aligne_gauche"><span class="bleu">grid-area</span>: <span class="orange_fonce">header</span>;<br><span class="bleu">grid-area</span>: <span class="orange_fonce">sidebar</span>;<br><span class="bleu">grid-area</span>: <span class="orange_fonce">content</span>;<br><span class="bleu">grid-area</span>: <span class="orange_fonce">footer</span>;</td>
+                        </tr>
+                        <tr>
+                            <td><span class="bleu">grid-column</span></td>
+                            <td class="cellule_td_aligne_gauche">Définition de la position et de l'étendue d'une colonne dans la grille.</td>
+                            <td class="cellule_td_aligne_gauche"><span class="bleu">grid-column</span>: <span class="orange_fonce">1 / 3</span>;<br><span class="bleu">grid-column</span>: <span class="orange_fonce">2 / span 2</span>;</td>
+                        </tr>
+                        <tr>
+                            <td><span class="bleu">grid-row</span></td>
+                            <td class="cellule_td_aligne_gauche">Définition de la position et de l'étendue d'une ligne dans la grille.</td>
+                            <td class="cellule_td_aligne_gauche"><span class="bleu">grid-row</span>: <span class="orange_fonce">1 / 3</span>;<br><span class="bleu">grid-row</span>: <span class="orange_fonce">2 / span 2</span>;</td>
+                        </tr>
+                        <tr>
+                            <td><span class="bleu">grid-column-start</span></td>
+                            <td class="cellule_td_aligne_gauche">Définition de la position de départ d'une colonne dans la grille.</td>
+                            <td class="cellule_td_aligne_gauche"><span class="bleu">grid-column-start</span>: <span class="orange_fonce">1</span>;<br><span class="bleu">grid-column-start</span>: <span class="orange_fonce">2</span>;</td>
+                        </tr>
+                        <tr>
+                            <td><span class="bleu">grid-column-end</span></td>
+                            <td class="cellule_td_aligne_gauche">Définition de la position de fin d'une colonne dans la grille.</td>
+                            <td class="cellule_td_aligne_gauche"><span class="bleu">grid-column-end</span>: <span class="orange_fonce">3</span>;<br><span class="bleu">grid-column-end</span>: <span class="orange_fonce">4</span>;</td>
+                        </tr>
+                        <tr>
+                            <td><span class="bleu">grid-row-start</span></td>
+                            <td class="cellule_td_aligne_gauche">Définition de la position de départ d'une ligne dans la grille.</td>
+                            <td class="cellule_td_aligne_gauche"><span class="bleu">grid-row-start</span>: <span class="orange_fonce">1</span>;<br><span class="bleu">grid-row-start</span>: <span class="orange_fonce">2</span>;</td>
+                        </tr>
+                        <tr>
+                            <td><span class="bleu">grid-row-end</span></td>
+                            <td class="cellule_td_aligne_gauche">Définition de la position de fin d'une ligne dans la grille.</td>
+                            <td class="cellule_td_aligne_gauche"><span class="bleu">grid-row-end</span>: <span class="orange_fonce">3</span>;<br><span class="bleu">grid-row-end</span>: <span class="orange_fonce">4</span>;</td>
+                        </tr>
+                        <tr>
+                            <td><span class="bleu">grid-auto-columns</span></td>
+                            <td class="cellule_td_aligne_gauche">Définition de la taille automatique des colonnes dans la grille.</td>
+                            <td class="cellule_td_aligne_gauche"><span class="bleu">grid-auto-columns</span>: <span class="orange_fonce">100px</span>;<br><span class="bleu">grid-auto-columns</span>: <span class="orange_fonce">1fr</span>;</td>
+                        </tr>
+                        <tr>
+                            <td><span class="bleu">grid-auto-rows</span></td>
+                            <td class="cellule_td_aligne_gauche">Définition de la taille automatique des lignes dans la grille.</td>
+                            <td class="cellule_td_aligne_gauche"><span class="bleu">grid-auto-rows</span>: <span class="orange_fonce">100px</span>;<br><span class="bleu">grid-auto-rows</span>: <span class="orange_fonce">1fr</span>;</td>
+                        </tr>
+                        <tr>
+                            <td><span class="bleu">grid-template</span></td>
+                            <td class="cellule_td_aligne_gauche">Propriété raccourcie pour grid-template-rows, grid-template-columns et grid-template-areas.</td>
+                            <td class="cellule_td_aligne_gauche"><span class="bleu">grid-template</span>: <span class="orange_fonce">"header header header" 100px "sidebar content content" 200px "footer footer footer" 50px / 1fr 2fr 1fr</span>;</td>
+                        </tr>
+                        <tr>
+                            <td><span class="bleu">grid</span></td>
+                            <td class="cellule_td_aligne_gauche">Propriété raccourcie pour grid-template-rows, grid-template-columns, grid-template-areas, grid-auto-rows, grid-auto-columns et grid-auto-flow.</td>
+                            <td class="cellule_td_aligne_gauche"><span class="bleu">grid</span>: <span class="orange_fonce">"header header header" 100px "sidebar content content" 200px "footer footer footer" 50px / 1fr 2fr 1fr</span>;</td>
+                        </tr>
+                        <tr>
+                            <td><span class="bleu">place-items</span></td>
+                            <td class="cellule_td_aligne_gauche">Propriété raccourcie pour align-items et justify-items.</td>
+                            <td class="cellule_td_aligne_gauche"><span class="bleu">place-items</span>: <span class="orange_fonce">center stretch</span>;</td>
+                        </tr>
+                        <tr>
+                            <td><span class="bleu">place-content</span></td>
+                            <td class="cellule_td_aligne_gauche">Propriété raccourcie pour align-content et justify-content.</td>
+                            <td class="cellule_td_aligne_gauche"><span class="bleu">place-content</span>: <span class="orange_fonce">center stretch</span>;</td>
+                        </tr>
+                        <tr>
+                            <td><span class="bleu">place-self</span></td>
+                            <td class="cellule_td_aligne_gauche">Propriété raccourcie pour align-self et justify-self.</td>
+                            <td class="cellule_td_aligne_gauche"><span class="bleu">place-self</span>: <span class="orange_fonce">center stretch</span>;</td>
+                        </tr>
+                       </tbody>
+                </table>
+
+
+            </section>
+
+        </main>
+
+    </body>
+</html>

@@ -1,0 +1,614 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Glossaire des balises</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+
+<body>
+
+    <header>
+
+        <div class="conteneur_menu">
+
+            <!-- Première ligne : logo -->
+            <div class="ligne_logo">
+                <img src="../images/logo_cerf.jpg" class="logo_cerf" alt="Logo Cerf">
+                <h1>Cours HTML - Glossaire des balises</h1>
+                <img src="../images/logo_html.png" class="logo-langage-programmation" alt="Logo HTML">
+            </div>
+
+            <!-- Ligne séparatrice -->
+            <hr class="separateur_menu">
+
+            <!-- Deuxième ligne : navigation -->
+            <nav class="navigation">
+
+                <a href="../index.html" class="liens_menu">
+                    Accueil
+                </a>
+
+                <div class="menu_deroulant">
+
+                    <a href="cours_html.html" class="liens_menu">
+                        Cours
+                    </a>
+                    
+
+                    <div class="sous_menu">
+
+                        <div class="sous_menu_deroulant">
+
+                            <a href="#" class="lien_categorie">
+                                Développement
+                            </a>
+
+                            <div class="sous_sous_menu">
+                                <a href="cours_html.html">HTML</a>
+                                <a href="cours_css.html">CSS</a>
+                                <a href="cours_javascript.html">JavaScript</a>
+                                <a href="cours_python.html">Python</a>
+                            </div>
+
+                        </div>
+
+                        <div class="sous_menu_deroulant">
+
+                            <a href="#" class="lien_categorie">
+                                Réseaux
+                            </a>
+
+                            <div class="sous_sous_menu">
+                                <a href="reseaux_1.html">Introduction aux réseaux</a>
+                                <a href="protocoles.html">Protocoles</a>
+                            </div>
+
+                        </div>
+
+                        <div class="sous_menu_deroulant">
+
+                            <a href="#" class="lien_categorie">
+                                Systèmes
+                            </a>
+
+                            <div class="sous_sous_menu">
+                                <a href="windows.html">Windows</a>
+                                <a href="linux.html">Linux</a>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </nav>
+
+        </div>
+
+    </header>
+
+        <table>
+            <caption>Balises d'en-tête</caption>
+            <thead>
+                <tr>
+                    <th><strong>Balise</strong></th>
+                    <th><strong>Description</strong></th>
+                    <th><strong>Exemple</strong></th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr>
+                    <td><span class="gris"><strong>&lt;</strong></span><span class="balise">link</span><span class="gris"><strong>&gt;</strong></span></td>
+                    <td class="cellule_td_aligne_gauche">Liaison avec un fichier CSS</td>
+                    <td class="cellule_td_aligne_gauche"><span class="gris"><strong>&lt;</strong></span><span class="balise">link </span><span class="bleu">rel</span><span class="gris"><strong>=</strong></span><span class="bleu">"stylesheet" href</span><span class="gris"><strong>=</strong></span><span class="bleu">"style.css"</span><strong class="gris">&gt;</strong></td>
+                </tr>
+
+                <tr>
+                    <td><span class="gris"><strong>&lt;</strong></span><span class="balise">meta</span><span class="gris"><strong>&gt;</strong></span></td>
+                    <td class="cellule_td_aligne_gauche">Métadonnées de la page</td>
+                    <td class="cellule_td_aligne_gauche"><span class="gris"><strong>&lt;</strong></span><span class="balise">meta </span><span class="bleu">charset</span><span class="gris"><strong>=</strong></span><span class="bleu">"UTF-8"</span><strong class="gris">&gt;</strong></td>
+                </tr>
+
+                <tr>
+                    <td><span class="gris"><strong>&lt;</strong></span><span class="balise">script</span><span class="gris"><strong>&gt;</strong></span></td>
+                    <td class="cellule_td_aligne_gauche">Liaison avec un fichier JavaScript</td>
+                    <td class="cellule_td_aligne_gauche"><span class="gris"><strong>&lt;</strong></span><span class="balise">script </span><span class="bleu">src</span><span class="gris"><strong>=</strong></span><span class="bleu">"script.js"</span><strong class="gris">&gt;</strong><span class="gris"><strong>&lt;</strong></span><span class="gris"><strong>/</strong></span><span class="balise">script</span><span class="gris"><strong>&gt;</strong></span></td>
+                </tr>
+
+                <tr>
+                    <td><span class="gris"><strong>&lt;</strong></span><span class="balise">style</span><span class="gris"><strong>&gt;</strong></span></td>
+                    <td class="cellule_td_aligne_gauche">Ecrire du code CSS directement dans le fichier HTML</td>
+                    <td class="cellule_td_aligne_gauche"><span class="gris"><strong>&lt;</strong></span><span class="balise">style</span><strong class="gris">&gt;</strong><span class="orange">body </span><span class="jaune">{</span> <span class="bleu">color</span>: <span class="orange_fonce">white</span>; <span class="jaune">}</span><span class="gris"><strong>&lt;/</strong></span><span class="balise">style</span><span class="gris"><strong>&gt;</strong></span></td>
+                </tr>
+
+                <tr>
+                    <td><span class="gris"><strong>&lt;</strong></span><span class="balise">title</span><span class="gris"><strong>&gt;</strong></span></td>
+                    <td class="cellule_td_aligne_gauche">Définit le titre de la page</td>
+                    <td class="cellule_td_aligne_gauche"><span class="gris"><strong>&lt;</strong></span><span class="balise">title</span><strong class="gris">&gt;</strong><span>Mon Site Web</span><span class="gris"><strong>&lt;/</strong></span><span class="balise">title</span><span class="gris"><strong>&gt;</strong></span></td>
+                </tr>
+            </tbody>
+        </table>
+            
+        <table>
+            <caption>Balises de structuration du texte</caption>
+
+            <thead>
+                <tr>
+                    <th><strong>Balise</strong></th>
+                    <th><strong>Description</strong></th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr>
+                    <td><span class="gris"><strong>&lt;</strong></span><span class="balise">abbr</span><span class="gris"><strong>&gt;</strong></span></td>
+                    <td class="cellule_td_aligne_gauche">Définit une abréviation</td>
+                </tr>
+
+                <tr>
+                    <td><span class="gris"><strong>&lt;</strong></span><span class="balise">blockquote</span><span class="gris"><strong>&gt;</strong></span></td>
+                    <td class="cellule_td_aligne_gauche">Définit un bloc de citation</td>
+                </tr>
+
+                <tr>
+                    <td><span class="gris"><strong>&lt;</strong></span><span class="balise">cite</span><span class="gris"><strong>&gt;</strong></span></td>
+                    <td class="cellule_td_aligne_gauche">Définit le titre d'une œuvre</td>
+                </tr>
+
+                <tr>
+                    <td><span class="gris"><strong>&lt;</strong></span><span class="balise">q</span><span class="gris"><strong>&gt;</strong></span></td>
+                    <td class="cellule_td_aligne_gauche">Définit une citation</td>
+                </tr>
+
+                <tr>
+                    <td><span class="gris"><strong>&lt;</strong></span><span class="balise">sup</span><span class="gris"><strong>&gt;</strong></span></td>
+                    <td class="cellule_td_aligne_gauche">Exposant</td>
+                </tr>
+
+                <tr>
+                    <td><span class="gris"><strong>&lt;</strong></span><span class="balise">sub</span><span class="gris"><strong>&gt;</strong></span></td>
+                    <td class="cellule_td_aligne_gauche">Indice</td>
+                </tr>
+
+                <tr>
+                    <td><span class="gris"><strong>&lt;</strong></span><span class="balise">strong</span><span class="gris"><strong>&gt;</strong></span></td>
+                    <td class="cellule_td_aligne_gauche">Texte en gras</td>
+                </tr>
+
+                <tr>
+                    <td><span class="gris"><strong>&lt;</strong></span><span class="balise">em</span><span class="gris"><strong>&gt;</strong></span></td>
+                    <td class="cellule_td_aligne_gauche">Texte en italique</td>
+                </tr>
+
+                <tr>
+                    <td><span class="gris"><strong>&lt;</strong></span><span class="balise">mark</span><span class="gris"><strong>&gt;</strong></span></td>
+                    <td class="cellule_td_aligne_gauche">Texte surligné</td>
+                </tr>
+
+                <tr>
+                    <td><span class="gris"><strong>&lt;</strong></span><span class="balise">h1</span><span class="gris"><strong>&gt;</strong></span> à <span class="gris"><strong>&lt;</strong></span><span class="balise">h6</span><span class="gris"><strong>&gt;</strong></span></td>
+                    <td class="cellule_td_aligne_gauche">Titres</td>
+                </tr>
+        
+                <tr>
+                    <td><span class="gris"><strong>&lt;</strong></span><span class="balise">img</span><span class="gris"><strong>&gt;</strong></span></td>
+                    <td class="cellule_td_aligne_gauche">Insertion d'une image<br><span class="gris"><strong>&lt;</strong></span><span class="balise">img </span><span class="bleu">src</span><span class="gris">=</span><span class="bleu">"chemin/image.jpg"</span> <span class="gris"> <span class="bleu">alt</span><span class="gris">=</span><span class="bleu">"Description de l'image"</span><span class="gris"><strong>&gt;</strong></span></td>
+                </tr>
+
+                <tr>
+                    <td><span class="gris"><strong>&lt;</strong></span><span class="balise">figure</span><span class="gris"><strong>&gt;</strong></span></td>
+                    <td class="cellule_td_aligne_gauche">Figure</td>
+                </tr>
+
+                <tr>
+                    <td><span class="gris"><strong>&lt;</strong></span><span class="balise">figcaption</span><span class="gris"><strong>&gt;</strong></span></td>
+                    <td class="cellule_td_aligne_gauche">Légende d'une figure</td>
+                </tr>
+
+                <tr>
+                    <td><span class="gris"><strong>&lt;</strong></span><span class="balise">audio</span><span class="gris"><strong>&gt;</strong></span></td>
+                    <td class="cellule_td_aligne_gauche">Insertion d'un fichier audio</td>
+                </tr>
+
+                <tr>
+                    <td><span class="gris"><strong>&lt;</strong></span><span class="balise">video</span><span class="gris"><strong>&gt;</strong></span></td>
+                    <td class="cellule_td_aligne_gauche">Insertion d'un fichier vidéo</td> 
+                </tr>
+
+                <tr>
+                    <td><span class="gris"><strong>&lt;</strong></span><span class="balise">source</span><span class="gris"><strong>&gt;</strong></span></td>
+                    <td class="cellule_td_aligne_gauche">Format source pour les balises<span class="gris"><strong>&lt;</strong></span><span class="balise">audio</span><span class="gris"><strong>&gt;</strong></span> et <span class="gris"><strong>&lt;</strong></span><span class="balise">video</span><span class="gris"><strong>&gt;</strong></span></td>
+                </tr>
+
+                <tr>
+                    <td><span class="gris"><strong>&lt;</strong></span><span class="balise">a</span><span class="gris"><strong>&gt;</strong></span></td>
+                    <td class="cellule_td_aligne_gauche">Lien hypertexte</td>
+                </tr>
+
+                <tr>
+                    <td><span class="gris"><strong>&lt;</strong></span><span class="balise">br</span><span class="gris"><strong>&gt;</strong></span></td>
+                    <td class="cellule_td_aligne_gauche">Retour à la ligne</td>
+                </tr>
+
+                <tr>
+                    <td><span class="gris"><strong>&lt;</strong></span><span class="balise">hr</span><span class="gris"><strong>&gt;</strong></span></td>
+                    <td class="cellule_td_aligne_gauche">Ligne horizontale</td>
+                </tr>
+
+                <tr>
+                    <td><span class="gris"><strong>&lt;</strong></span><span class="balise">p</span><span class="gris"><strong>&gt;</strong></span></td>
+                    <td class="cellule_td_aligne_gauche">Paragraphe</td>
+                </tr>
+
+                <tr>
+                    <td><span class="gris"><strong>&lt;</strong></span><span class="balise">address</span><span class="gris"><strong>&gt;</strong></span></td>
+                    <td class="cellule_td_aligne_gauche">Adresse de contact</td>
+                </tr>
+
+                <tr>
+                    <td><span class="gris"><strong>&lt;</strong></span><span class="balise">del</span><span class="gris"><strong>&gt;</strong></span></td>
+                    <td class="cellule_td_aligne_gauche">Texte supprimé</td>
+                </tr>
+
+                <tr>
+                    <td><span class="gris"><strong>&lt;</strong></span><span class="balise">ins</span><span class="gris"><strong>&gt;</strong></span></td>
+                    <td class="cellule_td_aligne_gauche">Texte inséré</td>
+                </tr>
+
+                <tr>
+                    <td><span class="gris"><strong>&lt;</strong></span><span class="balise">dfn</span><span class="gris"><strong>&gt;</strong></span></td>
+                    <td class="cellule_td_aligne_gauche">Définition</td>
+                </tr>
+
+                <tr>
+                    <td><span class="gris"><strong>&lt;</strong></span><span class="balise">kbd</span><span class="gris"><strong>&gt;</strong></span></td>
+                    <td class="cellule_td_aligne_gauche">Entrée au clavier</td>
+                </tr>
+
+                <tr>
+                    <td><span class="gris"><strong>&lt;</strong></span><span class="balise">pre</span><span class="gris"><strong>&gt;</strong></span></td>
+                    <td class="cellule_td_aligne_gauche">Texte préformaté</td>
+                </tr>
+
+                <tr>
+                    <td><span class="gris"><strong>&lt;</strong></span><span class="balise">progress</span><span class="gris"><strong>&gt;</strong></span></td>
+                    <td class="cellule_td_aligne_gauche">Barre de progression</td>
+                </tr>
+
+                <tr>
+                    <td><span class="gris"><strong>&lt;</strong></span><span class="balise">time</span><span class="gris"><strong>&gt;</strong></span></td>
+                    <td class="cellule_td_aligne_gauche">Date ou Heure</td>
+                </tr>
+            </tbody>
+
+        </table>
+
+        <table>
+
+            <caption>Balises de listes</caption>
+
+            <thead>
+                <tr>
+                    <th><strong>Balise</strong></th>
+                    <th><strong>Description</strong></th>
+                    <th><strong>Exemple</strong></th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr>
+                    <td><span class="gris"><strong>&lt;</strong></span><span class="balise">ul</span><span class="gris"><strong>&gt;</strong></span></td>
+                    <td class="cellule_td_aligne_gauche">Liste à puce non numérotée</td>
+                    <td class="cellule_td_aligne_gauche"><span class="gris"><strong>&lt;</strong></span><span class="balise">ul</span><strong class="gris">&gt;</strong><br>&nbsp&nbsp&nbsp&nbsp<span class="gris"><strong>&lt;</strong></span><span class="balise">li</span><span class="gris"><strong>&gt;</strong></span>Élément 1<span class="gris"><strong>&lt;/</strong></span><span class="balise">li</span><span class="gris"><strong>&gt;</strong></span><br>&nbsp&nbsp&nbsp&nbsp<span class="gris"><strong>&lt;</strong></span><span class="balise">li</span><span class="gris"><strong>&gt;</strong></span>Élément 2<span class="gris"><strong>&lt;/</strong></span><span class="balise">li</span><span class="gris"><strong>&gt;</strong></span><br><span class="gris"><strong>&lt;/</strong></span><span class="balise">ul</span><span class="gris"><strong>&gt;</strong></ span></td>
+                </tr>
+
+                <tr>
+                    <td><span class="gris"><strong>&lt;</strong></span><span class="balise">ol</span><span class="gris"><strong>&gt;</strong></span></td>
+                    <td class="cellule_td_aligne_gauche">Liste à puce numérotée</td>
+                    <td class="cellule_td_aligne_gauche"><span class="gris"><strong>&lt;</strong></span><span class="balise">ol</span><strong class="gris">&gt;</strong><br>&nbsp&nbsp&nbsp&nbsp<span class="gris"><strong>&lt;</strong></span><span class="balise">li</span><span class="gris"><strong>&gt;</strong></span>Élément 1<span class="gris"><strong>&lt;/</strong></span><span class="balise">li</span><span class="gris"><strong>&gt;</strong></span><br>&nbsp&nbsp&nbsp&nbsp<span class="gris"><strong>&lt;</strong></span><span class="balise">li</span><span class="gris"><strong>&gt;</strong></span>Élément 2<span class="gris"><strong>&lt;/</strong></span><span class="balise">li</span><span class="gris"><strong>&gt;</strong></span><br><span class="gris"><strong>&lt;/</strong></span><span class="balise">ol</span><span class="gris"><strong>&gt;</strong></span></td>
+                </tr>
+
+                <tr>
+                    <td><span class="gris"><strong>&lt;</strong></span><span class="balise">li</span><span class="gris"><strong>&gt;</strong></span></td>
+                    <td class="cellule_td_aligne_gauche">Élément d'une liste<br>&nbsp&nbsp<span class="gris">-> <em>à l'intérieur d'une balise</span> <span class="gris"><strong>&lt;</strong></span><span class="balise">ul</span><span class="gris"><strong>&gt;</strong></span> <span class="gris">ou</span> <span class="gris"><strong>&lt;</strong></span><span class="balise">ol</span><span class="gris"><strong>&gt;</strong></span></em></td>
+                    <td class="cellule_td_aligne_gauche"><span class="gris"><strong>&lt;</strong></span><span class="balise">li</span><strong class="gris">&gt;</strong><span>Élément de la liste</span><span class="gris"><strong>&lt;/</strong></span><span class="balise">li</span><span class="gris"><strong>&gt;</strong></span></td>
+                </tr>
+
+                <tr>
+                    <td><span class="gris"><strong>&lt;</strong></span><span class="balise">dl</span><span class="gris"><strong>&gt;</strong></span></td>
+                    <td class="cellule_td_aligne_gauche">Liste de descriptions</td>
+                    <td class="cellule_td_aligne_gauche"><span class="gris"><strong>&lt;</strong></span><span class="balise">dl</span><strong class="gris">&gt;</strong><br>&nbsp&nbsp&nbsp&nbsp<span class="gris"><strong>&lt;</strong></span><span class="balise">dt</span><span class="gris"><strong>&gt;</strong></span>Terme 1<span class="gris"><strong>&lt;/</strong></span><span class="balise">dt</span><span class="gris"><strong>&gt;</strong></span><br>&nbsp&nbsp&nbsp&nbsp<span class="gris"><strong>&lt;</strong></span><span class="balise">dd</span><span class="gris"><strong>&gt;</strong></span>Description du terme 1<span class="gris"><strong>&lt;/</strong></span><span class="balise">dd</span><span class="gris"><strong>&gt;</strong></span><br>&nbsp&nbsp&nbsp&nbsp<span class="gris"><strong>&lt;</strong></span><span class="balise">dt</span><span class="gris"><strong>&gt;</strong></span>Terme 2<span class="gris"><strong>&lt;/</strong></span><span class="balise">dt</span><span class="gris"><strong>&gt;</strong></span><br>&nbsp&nbsp&nbsp&nbsp<span class="gris"><strong>&lt;</strong></span><span class="balise">dd</span><span class="gris"><strong>&gt;</strong></span>Description du terme 2<span class="gris"><strong>&lt;/</strong></span><span class="balise">dd</span><span class="gris"><strong>&gt;</strong></ span><br><span class="gris"><strong>&lt;/</strong></span><span class="balise">dl</span><span class="gris"><strong>&gt;</strong></span></td>
+                </tr >
+
+                <tr>
+                    <td><span class="gris"><strong>&lt;</strong></span><span class="balise">dt</span><span class="gris"><strong>&gt;</strong></span></td>
+                    <td class="cellule_td_aligne_gauche">Définition dans une liste de descriptions<br>&nbsp&nbsp<span class="gris">-> <em>à l'intérieur d'une balise</span> <span class="gris"><strong>&lt;</strong></span><span class="balise">dl</span><span class="gris"><strong>&gt;</strong></span></em></td>
+                    <td class="cellule_td_aligne_gauche"><span class="gris"><strong>&lt;</strong></span><span class="balise">dt</span><strong class="gris">&gt;</strong><span>Terme</span><span class="gris"><strong>&lt;/</strong></span><span class="balise">dt</span><span class="gris"><strong>&gt;</strong></span></td>
+                </tr>
+
+                <tr>
+                    <td><span class="gris"><strong>&lt;</strong></span><span class="balise">dd</span><span class="gris"><strong>&gt;</strong></span></td>
+                    <td class="cellule_td_aligne_gauche">Description dans une liste de descriptions<br>&nbsp&nbsp<span class="gris">-> <em>à l'intérieur d'une balise</span> <span class="gris"><strong>&lt;</strong></span><span class="balise">dl</span><span class="gris"><strong>&gt;</strong></span></em></td>
+                    <td class="cellule_td_aligne_gauche"><span class="gris"><strong>&lt;</strong></span><span class="balise">dd</span><strong class="gris">&gt;</strong><span>Description du terme</span><span class="gris"><strong>&lt;/</strong></span><span class="balise">dd</span><span class="gris"><strong>&gt;</strong></ span></td>
+                </tr>
+            </tbody>
+        </table>
+
+        <table>
+            <caption>Balises de tableau</caption>
+            <thead>
+                <tr>
+                    <th><strong>Balise</strong></th>
+                    <th><strong>Description</strong></th>
+                    <th><strong>Exemple</strong></th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr>
+                    <td><span class="gris"><strong>&lt;</strong></span><span class="balise">table</span><span class="gris"><strong>&gt;</strong></span></td>
+                    <td class="cellule_td_aligne_gauche">Création d'un tableau</td>
+                    <td class="cellule_td_aligne_gauche"><span class="gris"><strong>&lt;</strong></span><span class="balise">table</span><strong class="gris">&gt;</strong><br>&nbsp&nbsp&nbsp&nbsp<span class="gris"><strong>&lt;</strong></span><span class="balise">tr</span><span class="gris"><strong>&gt;</strong></span><br>&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp<span class="gris"><strong>&lt;</strong></span><span class="balise">td</span><span class="gris"><strong>&gt;</strong></span>Cellule 1<span class="gris"><strong>&lt;/</strong></span><span class="balise">td</span><span class="gris"><strong>&gt;</strong></span><br>&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp<span class="gris"><strong>&lt;</strong></span><span class="balise">td</span><span class="gris"><strong>&gt;</strong></span>Cellule 2<span class="gris"><strong>&lt;/</strong></span><span class="balise">td</span><span class="gris"><strong>&gt;</strong></span><br>&nbsp&nbsp&nbsp&nbsp<span class="gris"><strong>&lt;/</strong></span><span class="balise">tr</span><span class="gris"><strong>&gt;</strong></span><br><span class="gris"><strong>&lt;/</strong></span><span class="balise">table</span><span class="gris"><strong>&gt;</strong></span></td>
+                </tr>
+
+                <tr>
+                    <td><span class="gris"><strong>&lt;</strong></span><span class="balise">caption</span><span class="gris"><strong>&gt;</strong></span></td>
+                    <td class="cellule_td_aligne_gauche">Légende d'un tableau<br>&nbsp&nbsp&nbsp<span class="gris">-> <em>à l'intérieur d'une balise</span> <span class="gris"><strong>&lt;</strong></span><span class="balise">table</span><span class="gris"><strong>&gt;</strong></span></em></td></td>
+                    <td class="cellule_td_aligne_gauche"><span class="gris"><strong>&lt;</strong></span><span class="balise">caption</span><strong class="gris">&gt;</strong><span>Légende du tableau</span><span class="gris"><strong>&lt;/</strong></span><span class="balise">caption</span><span class="gris"><strong>&gt;</strong></span></td>
+                </tr>
+
+                <tr>
+                    <td><span class="gris"><strong>&lt;</strong></span><span class="balise">thead</span><span class="gris"><strong>&gt;</strong></span></td>
+                    <td class="cellule_td_aligne_gauche">Ligne d'en-tête d'un tableau<br>&nbsp&nbsp&nbsp<span class="gris">-> <em>à l'intérieur d'une balise</span> <span class="gris"><strong>&lt;</strong></span><span class="balise">table</span><span class="gris"><strong>&gt;</strong></span></em><br>&nbsp&nbsp&nbsp<span class="gris">-> <em>Regroupe les lignes qui constituent l'en-tête du tableau</em></span></td>
+                    <td class="cellule_td_aligne_gauche"><span class="gris"><strong>&lt;</strong></span><span class="balise">thead</span><strong class="gris">&gt;</strong><br>&nbsp&nbsp&nbsp&nbsp<span class="gris"><strong>&lt;</strong></span><span class="balise">tr</span><span class="gris"><strong>&gt;</strong></span><br>&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp<span class="gris"><strong>&lt;</strong></span><span class="balise">th</span><span class="gris"><strong>&gt;</strong></span>Cellule d'en-tête 1<span class="gris"><strong>&lt;/</strong></span><span class="balise">th</span><span class="gris"><strong>&gt;</strong></span><br>&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp<span class="gris"><strong>&lt;</strong></span><span class="balise">th</span><span class="gris"><strong>&gt;</strong></span>Cellule d'en-tête 2<span class="gris"><strong>&lt;/</strong></span><span class="balise">th</span><span class="gris"><strong>&gt;</strong></span><br>&nbsp&nbsp&nbsp&nbsp<span class="gris"><strong>&lt;/</strong></span><span class="balise">tr</span><span class="gris"><strong>&gt;</strong></span><br><span class="gris"><strong>&lt;/</strong></span><span class="balise">thead</span><span class="gris"><strong>&gt;</strong></span></td>
+                </tr>
+
+                <tr>
+                    <td><span class="gris"><strong>&lt;</strong></span><span class="balise">tbody</span><span class="gris"><strong>&gt;</strong></span></td>
+                    <td class="cellule_td_aligne_gauche">Ligne de corps d'un tableau<br>&nbsp&nbsp&nbsp<span class="gris">-> <em>à l'intérieur d'une balise</span> <span class="gris"><strong>&lt;</strong></span><span class="balise">table</span><span class="gris"><strong>&gt;</strong></span></em><br>&nbsp&nbsp&nbsp<span class="gris">-> <em>Regroupe les lignes contenant les données principales du tableau</em></span></td>
+                    <td class="cellule_td_aligne_gauche"><span class="gris"><strong>&lt;</strong></span><span class="balise">tbody</span><strong class="gris">&gt;</strong><br>&nbsp&nbsp&nbsp&nbsp<span class="gris"><strong>&lt;</strong></span><span class="balise">tr</span><span class="gris"><strong>&gt;</strong></span><br>&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp<span class="gris"><strong>&lt;</strong></span><span class="balise">td</span><span class="gris"><strong>&gt;</strong></span>Cellule 1<span class="gris"><strong>&lt;/</strong></span><span class="balise">td</span><span class="gris"><strong>&gt;</strong></span><br>&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp<span class="gris"><strong>&lt;</strong></span><span class="balise">td</span><span class="gris"><strong>&gt;</strong></span>Cellule 2<span class="gris"><strong>&lt;/</strong></span><span class="balise">td</span><span class="gris"><strong>&gt;</strong></span><br>&nbsp&nbsp&nbsp&nbsp<span class="gris"><strong>&lt;/</strong></span><span class="balise">tr</span><span class="gris"><strong>&gt;</strong></span><br><span class="gris"><strong>&lt;/</strong></span><span class="balise">tbody</span><span class="gris"><strong>&gt;</strong></span></td>
+                </tr>
+        
+                <tr>
+                    <td><span class="gris"><strong>&lt;</strong></span><span class="balise">tfoot</span><span class="gris"><strong>&gt;</strong></ span></td>
+                    <td class="cellule_td_aligne_gauche">Ligne de pied d'un tableau<br>&nbsp&nbsp&nbsp<span class="gris">-> <em>à l'intérieur d'une balise</span> <span class="gris"><strong>&lt;</strong></span><span class="balise">table</span><span class="gris"><strong>&gt;</strong></span></em><br>&nbsp&nbsp&nbsp<span class="gris">-> <em>Regroupe les lignes situées en bas du tableau, par exemple un total ou un récapitulatif</em></span></td>
+                    <td class="cellule_td_aligne_gauche"><span class="gris"><strong>&lt;</strong></span><span class="balise">tfoot</span><strong class="gris">&gt;</strong><br>&nbsp&nbsp&nbsp&nbsp<span class="gris"><strong>&lt;</strong></span><span class="balise">tr</span><span class="gris"><strong>&gt;</strong></span><br>&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp<span class="gris"><strong>&lt;</strong></span><span class="balise">td</span><span class="gris"><strong>&gt;</strong></span>Cellule 1<span class="gris"><strong>&lt;/</strong></span><span class="balise">td</span><span class="gris"><strong>&gt;</strong></span><br>&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp<span class="gris"><strong>&lt;</strong></span><span class="balise">td</span><span class="gris"><strong>&gt;</strong></span>Cellule 2<span class="gris"><strong>&lt;/</strong></span><span class="balise">td</span><span class="gris"><strong>&gt;</strong></span><br>&nbsp&nbsp&nbsp&nbsp<span class="gris"><strong>&lt;/</strong></span><span class="balise">tr</span><span class="gris"><strong>&gt;</strong></span><br><span class="gris"><strong>&lt;/</strong></span><span class="balise">tfoot</span><span class="gris"><strong>&gt;</strong></span></td>
+                </tr>
+
+                <tr>
+                    <td><span class="gris"><strong>&lt;</strong></span><span class="balise">tr</span><span class="gris"><strong>&gt;</strong></span></td>
+                    <td class="cellule_td_aligne_gauche">Ligne d'un tableau<br><em>&nbsp&nbsp<span class="gris">-> à l'intérieur d'une balise</span> <span class="gris"><strong>&lt;</strong></span><span class="balise">thead</span><span class="gris"><strong>&gt;</strong></span> <span class="gris">ou une balise</span> <span class="gris"><strong>&lt;</strong></span><span class="balise">tbody</span><span class="gris"><strong>&gt;</strong></span>  <span class="gris">ou une balise</span> <span class="gris"><strong>&lt;</strong></span><span class="balise">tfoot</span><span class="gris"><strong>&gt;</strong></span></em></td>
+                    <td class="cellule_td_aligne_gauche"><span class="gris"><strong>&lt;</strong></span><span class="balise">tr</span><strong class="gris">&gt;</strong><br>&nbsp&nbsp&nbsp&nbsp<span class="gris"><strong>&lt;</strong></span><span class="balise">td</span><span class="gris"><strong>&gt;</strong></span>Cellule 1<span class="gris"><strong>&lt;/</strong></span><span class="balise">td</span><span class="gris"><strong>&gt;</strong></span><br>&nbsp&nbsp&nbsp&nbsp<span class="gris"><strong>&lt;</strong></span><span class="balise">td</span><span class="gris"><strong>&gt;</strong></span>Cellule 2<span class="gris"><strong>&lt;/</strong></span><span class="balise">td</span><span class="gris"><strong>&gt;</strong></span><br><span class="gris"><strong>&lt;/</strong></span><span class="balise">tr</span><span class="gris"><strong>&gt;</strong></span></td>
+                </tr>
+
+                <tr>
+                    <td><span class="gris"><strong>&lt;</strong></span><span class="balise">th</span><span class="gris"><strong>&gt;</strong></span></td>
+                    <td class="cellule_td_aligne_gauche">Cellule d'en-tête d'un tableau<br>&nbsp&nbsp<span class="gris">-> <em>à l'intérieur d'une balise</span> <span class="gris"><strong>&lt;</strong></span><span class="balise">tr</span><span class="gris"><strong>&gt;</strong></span></em></td>
+                    <td class="cellule_td_aligne_gauche"><span class="gris"><strong>&lt;</strong></span><span class="balise">tr</span><strong class="gris">&gt;</strong><br>&nbsp&nbsp&nbsp&nbsp<span class="gris"><strong>&lt;</strong></span><span class="balise">th</span><span class="gris"><strong>&gt;</strong></span>En-tête 1<span class="gris"><strong>&lt;/</strong></span><span class="balise">th</span><span class="gris"><strong>&gt;</strong></span><br>&nbsp&nbsp&nbsp&nbsp<span class="gris"><strong>&lt;</strong></span><span class="balise">th</span><span class="gris"><strong>&gt;</strong></span>En-tête 2<span class="gris"><strong>&lt;/</strong></span><span class="balise">th</span><span class="gris"><strong>&gt;</strong></span><br><span class="gris"><strong>&lt;/</strong></span><span class="balise">tr</span><span class="gris"><strong>&gt;</strong></span></td>
+                </tr>
+
+                <tr>
+                    <td><span class="gris"><strong>&lt;</strong></span><span class="balise">td</span><span class="gris"><strong>&gt;</strong></span></td>
+                    <td class="cellule_td_aligne_gauche">Cellule d'un tableau<br>&nbsp&nbsp<span class="gris">-> <em>à l'intérieur d'une balise</span> <span class="gris"><strong>&lt;</strong></span><span class="balise">tr</span><span class="gris"><strong>&gt;</strong></span></em></td>
+                    <td class="cellule_td_aligne_gauche"><span class="gris"><strong>&lt;</strong></span><span class="balise">tr</span><strong class="gris">&gt;</strong><br>&nbsp&nbsp&nbsp&nbsp<span class="gris"><strong>&lt;</strong></span><span class="balise">td</span><span class="gris"><strong>&gt;</strong></span>Cellule 1<span class="gris"><strong>&lt;/</strong></span><span class="balise">td</span><span class="gris"><strong>&gt;</strong></span><br>&nbsp&nbsp&nbsp&nbsp<span class="gris"><strong>&lt;</strong></span><span class="balise">td</span><span class="gris"><strong>&gt;</strong></span>Cellule 2<span class="gris"><strong>&lt;/</strong></span><span class="balise">td</span><span class="gris"><strong>&gt;</strong></span><br><span class="gris"><strong>&lt;/</strong></span><span class="balise">tr</span><span class="gris"><strong>&gt;</strong></span></td>
+                </tr>
+            </tbody>
+        </table>
+
+        <table>
+            <caption>Balises de formulaire</caption>
+            <thead>
+                <tr>
+                    <th><strong>Balise</strong></th>
+                    <th><strong>Description</strong></th>
+                    <th><strong>Exemple</strong></th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr>
+                    <td><span class="gris"><strong>&lt;</strong></span><span class="balise">form</span><span class="gris"><strong>&gt;</strong></span></td>
+                    <td class="cellule_td_aligne_gauche">Création d'un formulaire<br><span class="gris">&nbsp&nbsp-> action : indique l'adresse à laquelle les données du formulaire seront envoyées</span><br><span class="gris">&nbsp&nbsp-> method : indique la méthode d'envoi des données (GET ou POST)</span></td>
+                    <td class="cellule_td_aligne_gauche"><span class="gris"><strong>&lt;</strong></span><span class="balise">form </span><span class="bleu">action</span><span class="gris">=</span><span class="bleu">"index.php"</span> <span class="bleu">method</span><span class="gris">=</span><span class="bleu">"post"</span><span class="gris"><strong>&gt;</strong></span><br>&nbsp&nbsp&nbsp&nbsp<span class="gris"><strong>-- Contenu du formulaire --</strong></span><br><span class="gris"><strong>&lt;/</strong></span><span class="balise">form</span><span class="gris"><strong>&gt;</strong></span></td>
+                </tr>
+
+                <tr>
+                    <td><span class="gris"><strong>&lt;</strong></span><span class="balise">fieldset</span><span class="gris"><strong>&gt;</strong></span></td>
+                    <td class="cellule_td_aligne_gauche">Regroupement de champs ayant un lien entre eux</td>
+                    <td class="cellule_td_aligne_gauche"><span class="gris"><strong>&lt;</strong></span><span class="balise">fieldset<span class="gris"><strong>&gt;</strong></span><br>&nbsp&nbsp&nbsp&nbsp<span class="gris"><strong>&lt;</strong></span><span class="balise">input </span><span class="bleu">type</span><span class="gris">=</span><span class="bleu">"text"</span> <span class="bleu">name</span><span class="gris">=</span><span class="bleu">"nom"</span><span class="gris"><strong>&gt;</strong></span><br>&nbsp&nbsp&nbsp&nbsp<span class="gris"><strong>&lt;</strong></span><span class="balise">input </span><span class="bleu">type</span><span class="gris">=</span><span class="bleu">"text"</span> <span class="bleu">name</span><span class="gris">=</span><span class="bleu">"prenom"</span><span class="gris"><strong>&gt;</strong></span><br><span class="gris"><strong>&lt;/</strong></span><span class="balise">fieldset</span><span class="gris"><strong>&gt;</strong></span></td>
+                </tr>
+
+                <tr>
+                    <td><span class="gris"><strong>&lt;</strong></span><span class="balise">legend</span><span class="gris"><strong>&gt;</strong></span></td>
+                    <td class="cellule_td_aligne_gauche">Donner un titre à un <span class="gris"><strong>&lt;</strong></span><span class="balise">fieldset</span><span class="gris"><strong>&gt;</strong></span><br>&nbsp&nbsp<span class="gris">-> <em>à l'intérieur d'une balise</span> <span class="gris"><strong>&lt;</strong></span><span class="balise">fieldset</span><span class="gris"><strong>&gt;</strong></span></em></td>
+                    <td class="cellule_td_aligne_gauche"><span class="gris"><strong>&lt;</strong></span><span class="balise">fieldset</span><span class="gris"><strong>&gt;</strong></span><br>&nbsp&nbsp&nbsp&nbsp<span class="gris"><strong>&lt;</strong></span><span class="balise">legend</span><strong class="gris">&gt;</strong><span>Informations personnelles</span><span class="gris"><strong>&lt;/</strong></span><span class="balise">legend</span><span class="gris"><strong>&gt;</strong></span><br>&nbsp&nbsp&nbsp&nbsp<span class="gris"><strong>&lt;</strong></span><span class="balise">input </span><span class="bleu">type</span><span class="gris">=</span><span class="bleu">"text"</span> <span class="bleu">name</span><span class="gris">=</span><span class="bleu">"nom"</span><span class="gris"><strong>&gt;</strong></span><br>&nbsp&nbsp&nbsp&nbsp<span class="gris"><strong>&lt;</strong></span><span class="balise">input </span><span class="bleu">type</span><span class="gris">=</span><span class="bleu">"text"</span> <span class="bleu">name</span><span class="gris">=</span><span class="bleu">"prenom"</span><span class="gris"><strong>&gt;</strong></span><br><span class="gris"><strong>&lt;/</strong></span><span class="balise">fieldset</span><span class="gris"><strong>&gt;</strong></span></td>
+                </tr>
+
+                <tr>
+                    <td><span class="gris"><strong>&lt;</strong></span><span class="balise">label</span><span class="gris"><strong>&gt;</strong></span></td>
+                    <td class="cellule_td_aligne_gauche">Libellé d'un champ de formulaire<br><span class="gris">&nbsp&nbsp-> L'attribut</span> <span class="bleu">"for"</span> <span class="gris">doit correspondre à l'attribut</span> <span class="bleu">"id"</span> <span class="gris">du champ concerné</span></td>
+                    <td class="cellule_td_aligne_gauche"><span class="gris"><strong>&lt;</strong></span><span class="balise">label </span><span class="bleu">for</span><span class="gris">=</span><span class="bleu">"nom"</span><span class="gris"><strong>&gt;</strong></span><span>Nom :</span><span class="gris"><strong>&lt;/</strong></span><span class="balise">label</span><span class="gris"><strong>&gt;</strong></span><br></td>
+                </tr>
+
+                <tr>
+                    <td><span class="gris"><strong>&lt;</strong></span><span class="balise">input</span><span class="gris"><strong>&gt;</strong></span></td>
+                    <td class="cellule_td_aligne_gauche">Champ de formulaire<br><span class="gris">&nbsp&nbsp-> type : indique le type de champ (text, email, password, number, date, radio, checkbox, tel)</span></td>
+                    <td class="cellule_td_aligne_gauche"><span class="gris"><strong>&lt;</strong></span><span class="balise">input </span><span class="bleu">type</span><span class="gris">=</span><span class="bleu">"text"</span> <span class="bleu">id</span><span class="gris">=</span><span class="bleu">"nom"</span><span class="gris"><strong>&gt;</strong></span></td>
+                </tr>
+
+                <tr>
+                    <td><span class="gris"><strong>&lt;</strong></span><span class="balise">textarea</span><span class="gris"><strong>&gt;</strong></span></td>
+                    <td class="cellule_td_aligne_gauche">Zone de texte multiligne<br><span class="gris">&nbsp&nbsp-> rows : indique le nombre de lignes dans la zone de texte</span><br><span class="gris">&nbsp&nbsp-> cols : indique la largeur approximative en nombre de caractères</span><br><span class="gris">&nbsp&nbsp-> maxlength : indique la longueur maximale du texte</span><br><span class="gris">&nbsp&nbsp-> placeholder : indique le texte à afficher lorsque la zone de texte est vide</span></td>
+                    <td class="cellule_td_aligne_gauche"><span class="gris"><strong>&lt;</strong></span><span class="balise">textarea </span><br>&nbsp&nbsp&nbsp&nbsp<span class="bleu">id</span><span class="gris">=</span><span class="bleu">"message"</span><br>&nbsp&nbsp&nbsp&nbsp<span class="bleu">name</span><span class="gris">=</span><span class="bleu">"message"</span><br>&nbsp&nbsp&nbsp&nbsp<span class="bleu">rows</span><span class="gris">=</span><span class="bleu">"5"</span><br>&nbsp&nbsp&nbsp&nbsp<span class="bleu">cols</span><span class="gris">=</span><span class="bleu">"40"</span><br>&nbsp&nbsp&nbsp&nbsp<span class="bleu">maxlength</span><span class="gris">=</span><span class="bleu">"200"</span><br>&nbsp&nbsp&nbsp&nbsp<span class="bleu">placeholder</span><span class="gris">=</span><span class="bleu">"Entrez votre message ici"</span><span class="gris"><strong>&gt;</strong></span><br><span class="gris"><strong>&lt;/</strong></span><span class="balise">textarea</span><span class="gris"><strong>&gt;</strong></span></td>
+
+                </tr>
+
+                <tr>
+                    <td><span class="gris"><strong>&lt;</strong></span><span class="balise">button</span><span class="gris"><strong>&gt;</strong></span></td>
+                    <td class="cellule_td_aligne_gauche">Bouton cliquable<br><span class="gris">&nbsp&nbsp-> type : indique le type de bouton (submit, reset, button)</span></td>
+                    <td class="cellule_td_aligne_gauche"><span class="gris"><strong>&lt;</strong></span><span class="balise">button </span><span class="bleu">type</span><span class="gris">=</span><span class="bleu">"submit"</span><span class="gris"><strong>&gt;</strong></span>Envoyer<span class="gris"><strong>&lt;/</strong></span><span class="balise">button</span><span class="gris"><strong>&gt;</strong></span></td>
+                </tr>
+
+                <tr>
+                    <td><span class="gris"><strong>&lt;</strong></span><span class="balise">select</span><span class="gris"><strong>&gt;</strong></span></td>
+                    <td class="cellule_td_aligne_gauche">Liste déroulante<br><span class="gris">&nbsp&nbsp-> name : indique le nom de la liste déroulante</span></td>
+                    <td class="cellule_td_aligne_gauche"><span class="gris"><strong>&lt;</strong></span><span class="balise">select </span><span class="bleu">name</span><span class="gris">=</span><span class="bleu">"choix"</span> <span class="bleu">id</span><span class="gris">=</span><span class="bleu">"choix"</span><span class="gris"><strong>&gt;</strong></span><br>&nbsp&nbsp&nbsp&nbsp<span class="gris"><strong>&lt;</strong></span><span class="balise">option</span><span class="gris"><strong>&gt;</strong></span>Option 1<span class="gris"><strong>&lt;/</strong></span><span class="balise">option</span><span class="gris"><strong>&gt;</strong></span><br>&nbsp&nbsp&nbsp&nbsp<span class="gris"><strong>&lt;</strong></span><span class="balise">option</span><span class="gris"><strong>&gt;</strong></span>Option 2<span class="gris"><strong>&lt;/</strong></span><span class="balise">option</span><span class="gris"><strong>&gt;</strong></span><br><span class="gris"><strong>&lt;/</strong></span><span class="balise">select</span><span class="gris"><strong>&gt;</strong></span></td>
+                </tr>
+
+                <tr>
+                    <td><span class="gris"><strong>&lt;</strong></span><span class="balise">option</span><span class="gris"><strong>&gt;</strong></span></td>
+                    <td class="cellule_td_aligne_gauche">Élément d'une liste déroulante<br><span class="gris">&nbsp&nbsp-> value : indique la valeur de l'option</span></td>
+                    <td class="cellule_td_aligne_gauche"><span class="gris"><strong>&lt;</strong></span><span class="balise">option </span><span class="bleu">value</span><span class="gris">=</span><span class="bleu">"option1"</span><span class="gris"><strong>&gt;</strong></span>Option 1<span class="gris"><strong>&lt;/</strong></span><span class="balise">option</span><span class="gris"><strong>&gt;</strong></span></td>
+                </tr>
+
+                <tr>
+                    <td><span class="gris"><strong>&lt;</strong></span><span class="balise">optgroup</span><span class="gris"><strong>&gt;</strong></span></td>
+                    <td class="cellule_td_aligne_gauche">Groupe d'éléments d'une liste déroulante<br>&nbsp&nbsp<span class="gris">-> <em>à l'intérieur d'une balise</span> <span class="gris"><strong>&lt;</strong></span><span class="balise">select</span><span class="gris"><strong>&gt;</strong></span></em><br><span class="gris">&nbsp&nbsp-> label : indique le label du groupe</span></td>
+                    <td class="cellule_td_aligne_gauche"><span class="gris"><strong>&lt;</strong></span><span class="balise">optgroup </span><span class="bleu">label</span><span class="gris">=</span><span class="bleu">"Normandie"</span><span class="gris"><strong>&gt;</strong></span><br>&nbsp&nbsp&nbsp&nbsp<span class="gris"><strong>&lt;</strong></span><span class="balise">option</span><span class="gris"><strong>&gt;</strong></span>Eure<span class="gris"><strong>&lt;/</strong></span><span class="balise">option</span><span class="gris"><strong>&gt;</strong></span><br>&nbsp&nbsp&nbsp&nbsp<span class="gris"><strong>&lt;</strong></span><span class="balise">option</span><span class="gris"><strong>&gt;</strong></span>Calvados<span class="gris"><strong>&lt;/</strong></span><span class="balise">option</span><span class="gris"><strong>&gt;</strong></span><br><span class="gris"><strong>&lt;/</strong></span><span class="balise">optgroup</span><span class="gris"><strong>&gt;</strong></span><br><br><span class="gris"><strong>&lt;</strong></span><span class="balise">optgroup </span><span class="bleu">label</span><span class="gris">=</span><span class="bleu">"Ile de France"</span><span class="gris"><strong>&gt;</strong></span><br>&nbsp&nbsp&nbsp&nbsp<span class="gris"><strong>&lt;</strong></span><span class="balise">option</span><span class="gris"><strong>&gt;</strong></span>Yvelines<span class="gris"><strong>&lt;/</strong></span><span class="balise">option</span><span class="gris"><strong>&gt;</strong></span><br>&nbsp&nbsp&nbsp&nbsp<span class="gris"><strong>&lt;</strong></span><span class="balise">option</span><span class="gris"><strong>&gt;</strong></span>Val d'oise<span class="gris"><strong>&lt;/</strong></span><span class="balise">option</span><span class="gris"><strong>&gt;</strong></span><br><span class="gris"><strong>&lt;/</strong></span><span class="balise">optgroup</span><span class="gris"><strong>&gt;</strong></span></td>
+                </tr>
+            
+            </tbody>
+        </table>
+
+
+        <table>
+            <caption>Balises sectionnantes</caption>
+            <thead>
+                <tr>
+                    <th><strong>Balise</strong></th>
+                    <th><strong>Description</strong></th>
+                    <th><strong>Exemple</strong></th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr>
+                    <td><span class="gris"><strong>&lt;</strong></span><span class="balise">header</span><span class="gris"><strong>&gt;</strong></span></td>
+                    <td class="cellule_td_aligne_gauche">Contient les éléments d'en-tête de la page</td>
+                    <td class="cellule_td_aligne_gauche"><span class="gris"><strong>&lt;</strong></span><span class="balise">header</span><span class="gris"><strong>&gt;</strong></span><br>&nbsp&nbsp&nbsp&nbsp<span class="gris"><strong>&lt;</strong></span><span class="balise">h1</span><span class="gris"><strong>&gt;</strong></span>Titre de la page<span class="gris"><strong>&lt;/</strong></span><span class="balise">h1</span><span class="gris"><strong>&gt;</strong></span><br><span class="gris"><strong>&lt;/</strong></span><span class="balise">header</span><span class="gris"><strong>&gt;</strong></span></td>
+                </tr>
+
+                <tr>
+                    <td><span class="gris"><strong>&lt;</strong></span><span class="balise">main</span><span class="gris"><strong>&gt;</strong></span></td>
+                    <td class="cellule_td_aligne_gauche">Contient le contenu principal de la page</td>
+                    <td class="cellule_td_aligne_gauche"><span class="gris"><strong>&lt;</strong></span><span class="balise">main</span><span class="gris"><strong>&gt;</strong></span><br>&nbsp&nbsp&nbsp&nbsp<span class="gris"><strong>&lt;</strong></span><span class="balise">p</span><span class="gris"><strong>&gt;</strong></span>Contenu principal<span class="gris"><strong>&lt;/</strong></span><span class="balise">p</span><span class="gris"><strong>&gt;</strong></span><br><span class="gris"><strong>&lt;/</strong></span><span class="balise">main</span><span class="gris"><strong>&gt;</strong></span></td>
+                </tr>
+
+
+                <tr>
+                    <td><span class="gris"><strong>&lt;</strong></span><span class="balise">nav</span><span class="gris"><strong>&gt;</strong></span></td>
+                    <td class="cellule_td_aligne_gauche">Contient les liens de navigation</td>
+                    <td class="cellule_td_aligne_gauche"><span class="gris"><strong>&lt;</strong></span><span class="balise">nav</span><span class="gris"><strong>&gt;</strong></span><br>&nbsp&nbsp&nbsp&nbsp<span class="gris"><strong>&lt;</strong></span><span class="balise">ul</span><span class="gris"><strong>&gt;</strong></span><br>&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp<span class="gris"><strong>&lt;</strong></span><span class="balise">li</span><span class="gris"><strong>&gt;</strong></span><a href="#" class="balise_nav">Accueil</a><span class="gris"><strong>&lt;/</strong></span><span class="balise">li</span><span class="gris"><strong>&gt;</strong></span><br>&nbsp&nbsp&nbsp&nbsp<span class="gris"><strong>&lt;/</strong></span><span class="balise">ul</span><span class="gris"><strong>&gt;</strong></span><br><span class="gris"><strong>&lt;/</strong></span><span class="balise">nav</span><span class="gris"><strong>&gt;</strong></span></td>
+                </tr>
+
+                <tr>
+                    <td><span class="gris"><strong>&lt;</strong></span><span class="balise">footer</span><span class="gris"><strong>&gt;</strong></span></td>
+                    <td class="cellule_td_aligne_gauche">Contient les éléments de pied de page</td>
+                    <td class="cellule_td_aligne_gauche"><span class="gris"><strong>&lt;</strong></span><span class="balise">footer</span><span class="gris"><strong>&gt;</strong></span><br>&nbsp&nbsp&nbsp&nbsp<span class="gris"><strong>&lt;</strong></span><span class="balise">p</span><span class="gris"><strong>&gt;</strong></span>© 2023 Mon Site Web. Tous droits réservés.<span class="gris"><strong>&lt;/</strong></span><span class="balise">p</span><span class="gris"><strong>&gt;</strong></span><br><span class="gris"><strong>&lt;/</strong></span><span class="balise">footer</span><span class="gris"><strong>&gt;</strong></span></td>
+                </tr>
+
+                <tr>
+                    <td><span class="gris"><strong>&lt;</strong></span><span class="balise">aside</span><span class="gris"><strong>&gt;</strong></span></td>
+                    <td class="cellule_td_aligne_gauche">Contient des éléments complémentaires, souvent un menu latéral</td>
+                    <td class="cellule_td_aligne_gauche"><span class="gris"><strong>&lt;</strong></span><span class="balise">aside</span><span class="gris"><strong>&gt;</strong></span><br>&nbsp&nbsp&nbsp&nbsp<span class="gris"><strong>&lt;</strong></span><span class="balise">p</span><span class="gris"><strong>&gt;</strong></span>Informations complémentaires<span class="gris"><strong>&lt;/</strong></span><span class="balise">p</span><span class="gris"><strong>&gt;</strong></span><br><span class="gris"><strong>&lt;/</strong></span><span class="balise">aside</span><span class="gris"><strong>&gt;</strong></span></td>
+                </tr>
+
+                <tr>
+                    <td><span class="gris"><strong>&lt;</strong></span><span class="balise">section</span><span class="gris"><strong>&gt;</strong></span></td>
+                    <td class="cellule_td_aligne_gauche">Définit une section dans le document</td>
+                    <td class="cellule_td_aligne_gauche"><span class="gris"><strong>&lt;</strong></span><span class="balise">section</span><span class="gris"><strong>&gt;</strong></span><br>&nbsp&nbsp&nbsp&nbsp<span class="gris"><strong>&lt;</strong></span><span class="balise">h2</span><span class="gris"><strong>&gt;</strong></span>Titre de la section<span class="gris"><strong>&lt;/</strong></span><span class="balise">h2</span><span class="gris"><strong>&gt;</strong></span><br><span class="gris"><strong>&lt;/</strong></span><span class="balise">section</span><span class="gris"><strong>&gt;</strong></span></td>
+                </tr>
+
+                <tr>
+                    <td><span class="gris"><strong>&lt;</strong></span><span class="balise">article</span><span class="gris"><strong>&gt;</strong></span></td>
+                    <td class="cellule_td_aligne_gauche">Définit un article indépendant dans le document</td>
+                    <td class="cellule_td_aligne_gauche"><span class="gris"><strong>&lt;</strong></span><span class="balise">article</span><span class="gris"><strong>&gt;</strong></span><br>&nbsp&nbsp&nbsp&nbsp<span class="gris"><strong>&lt;</strong></span><span class="balise">h2</span><span class="gris"><strong>&gt;</strong></span>Titre de l'article<span class="gris"><strong>&lt;/</strong></span><span class="balise">h2</span><span class="gris"><strong>&gt;</strong></span><br><span class="gris"><strong>&lt;/</strong></span><span class="balise">article</span><span class="gris"><strong>&gt;</strong></span></td>
+                </tr>
+
+            </tbody>
+        </table>
+
+        <table>
+            <caption>Balises universelles</caption>
+            <thead>
+                <tr>
+                    <th><strong>Balise</strong></th>
+                    <th><strong>Description</strong></th>
+                    <th><strong>Exemple</strong></th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr>
+                    <td><span class="gris"><strong>&lt;</strong></span><span class="balise">div</span><span class="gris"><strong>&gt;</strong></span></td>
+                    <td class="cellule_td_aligne_gauche">Balise universelle de type bloc</td>
+                    <td class="cellule_td_aligne_gauche"><span class="gris"><strong>&lt;</strong></span><span class="balise">div </span><span class="bleu">class</span><span class="gris">=</span><span class="bleu">"couleur_rouge"</span> <span class="bleu">id</span><span class="gris">=</span><span class="bleu">"nom"</span><span class="gris"><strong>&gt;</strong></span><span class="rouge">Texte en rouge</span><span class="gris"><strong>&lt;/</strong></span><span class="balise">div</span><span class="gris"><strong>&gt;</strong></span></td>
+                </tr>
+
+                <tr>
+                    <td><span class="gris"><strong>&lt;</strong></span><span class="balise">span</span><span class="gris"><strong>&gt;</strong></span></td>
+                    <td class="cellule_td_aligne_gauche">Balise universelle de type inline</td>
+                    <td class="cellule_td_aligne_gauche"><span class="gris"><strong>&lt;</strong></span><span class="balise">span </span><span class="bleu">class</span><span class="gris">=</span><span class="bleu">"couleur_rouge"</span> <span class="bleu">id</span><span class="gris">=</span><span class="bleu">"nom"</span><span class="gris"><strong>&gt;</strong></span><span class="rouge">Texte en rouge</span><span class="gris"><strong>&lt;/</strong></span><span class="balise">span</span><span class="gris"><strong>&gt;</strong></span></td>
+                </tr>
+
+            </tbody>
+        </table>
+
+        <table>
+            <caption>Entités HTML</caption>
+            <thead>
+                <tr>
+                    <th><strong>Entités</strong></th>
+                    <th><strong>Description</strong></th>
+                    <th><strong>Aperçu</strong></th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr>
+                    <td><span class="rouge">&amp;#123;</span></td>
+                    <td class="cellule_td_aligne_gauche">Accolade gauche</td>
+                    <td>&#123;</td>
+                </tr>
+
+                <tr>
+                    <td><span class="rouge">&amp;#125;</span></td>
+                    <td class="cellule_td_aligne_gauche">Accolade droite</td>
+                    <td>&#125;</td>
+                </tr>
+
+                <tr>
+                    <td><span class="rouge">&amp;lt;</span></td>
+                    <td class="cellule_td_aligne_gauche">Chevron gauche</td>
+                    <td>&lt;</td>
+                </tr>
+
+                <tr>
+                    <td><span class="rouge">&amp;gt;</span></td>
+                    <td class="cellule_td_aligne_gauche">Chevron droit</td>
+                    <td>&gt;</td>
+                </tr>
+
+                <tr>
+                    <td><span class="rouge">&amp;amp;</span></td>
+                    <td class="cellule_td_aligne_gauche">Esperluette</td>
+                    <td>&amp;</td>
+                </tr>
+
+                <tr>
+                    <td><span class="rouge">&amp;nbsp;</span></td>
+                    <td class="cellule_td_aligne_gauche">Espace</td>
+                    <td>&nbsp;</td>
+                </tr>
+
+            </tbody>
+        </table>
+
+</body>
+        
+</html>
+

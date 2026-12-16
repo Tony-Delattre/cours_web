@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modifier les extrémités d'un rectangle</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+
+<body>
+
+    <header>
+
+        <div class="conteneur_menu">
+
+            <!-- Première ligne : logo -->
+            <div class="ligne_logo">
+
+                <img src="../images/logo_cerf.jpg" class="logo_cerf" alt="Logo Cerf">
+                <h1>Modifier les extrémités d'un rectangle</h1>
+
+            </div>
+
+            <!-- Ligne séparatrice -->
+            <hr class="separateur_menu">
+
+            <!-- Deuxième ligne : navigation -->
+            <nav class="navigation">
+
+                <a href="../index.html" class="liens_menu">
+                    Accueil
+                </a>
+
+                <div class="menu_deroulant">
+
+                    <a href="cours_html.html" class="liens_menu">
+                        Cours
+                    </a>
+                    
+
+                    <div class="sous_menu">
+
+                        <div class="sous_menu_deroulant">
+
+                            <a href="#" class="lien_categorie">
+                                Développement
+                            </a>
+
+                            <div class="sous_sous_menu">
+                                <a href="cours_html.html">HTML</a>
+                                <a href="cours_css.html">CSS</a>
+                                <a href="cours_javascript.html">JavaScript</a>
+                                <a href="cours_python.html">Python</a>
+                            </div>
+
+                        </div>
+
+                        <div class="sous_menu_deroulant">
+
+                            <a href="#" class="lien_categorie">
+                                Réseaux
+                            </a>
+
+                            <div class="sous_sous_menu">
+                                <a href="reseaux_1.html">Introduction aux réseaux</a>
+                                <a href="protocoles.html">Protocoles</a>
+                            </div>
+
+                        </div>
+
+                        <div class="sous_menu_deroulant">
+
+                            <a href="#" class="lien_categorie">
+                                Systèmes
+                            </a>
+
+                            <div class="sous_sous_menu">
+                                <a href="windows.html">Windows</a>
+                                <a href="linux.html">Linux</a>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </nav>
+
+        </div>
+
+    </header>
+
+    <main>
+
+        <div class="conteneur_lien_cours">  
+            <p class="angle-rectangle angle-rectangle-sans-a">Modifier les extrémités d'un rectangle avec bordure</p>
+        </div>
+
+        <p class="paragraphe-margin-left paragraphe-margin-top white">En HTML :</p>
+        <p class="paragraphe-margin-left white"><span class="gris"><strong>&lt;</strong></span><span class="balise">p </span><span class="bleu">class</span><span class="gris">=</span><span class="bleu">"angle-rectangle"</span><span class="gris"><strong>&gt;</strong></span>Modifier les extrémités d'un rectangle avec bordure<span class="gris"><strong>&lt;/</strong></span><span class="balise">p</span><span class="gris"><strong>&gt;</strong></span></p>
+        
+        <p class="paragraphe-margin-left paragraphe-margin-top white">En CSS :</p>
+        <p class="paragraphe-margin-left orange">.angle-rectangle <span class="jaune">{</span></p>
+        &nbsp&nbsp&nbsp&nbsp<span class="paragraphe-margin-left bleu">position</span><span class="white">:  </span><span class="orange_fonce">relative</span><span class="white">;</span>&nbsp&nbsp&nbsp&nbsp<span class="gris">&#47;&#42; Nécessaire pour le positionnement du pseudo-élément &#42;&#47;</span><br>
+        &nbsp&nbsp&nbsp&nbsp<span class="paragraphe-margin-left bleu">color</span><span class="white">:  </span><span class="orange_fonce">white</span><span class="white">;</span>&nbsp&nbsp&nbsp&nbsp<span class="gris">&#47;&#42; Couleur du texte en blanc &#42;&#47;</span><br>
+        &nbsp&nbsp&nbsp&nbsp<span class="paragraphe-margin-left bleu">padding</span><span class="white">:  </span><span class="vert">10px 20px 10px 20px</span><span class="white">;</span>&nbsp&nbsp&nbsp&nbsp<span class="gris">&#47;&#42;  Ajoute un peu d'espace à l'intérieur du conteneur &#42;&#47;</span><br><br>
+        &nbsp&nbsp&nbsp&nbsp<span class="paragraphe-margin-left bleu">clip-path</span><span class="white">:  </span><span class="jaune_clair">polygon</span><span class="violet">(</span>&nbsp&nbsp&nbsp&nbsp<span class="gris">&#47;&#42; Définition des coins avec clip-path &#42;&#47;</span><br>
+        &nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp<span class="vert">12px 0</span><span class="white">,</span>&nbsp&nbsp&nbsp&nbsp<span class="gris">&#47;&#42; coin supérieur gauche &#42;&#47;</span><br>
+        &nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp<span class="vert">100% 0</span><span class="white">,</span>&nbsp&nbsp&nbsp&nbsp<span class="gris">&#47;&#42; coin supérieur droit &#42;&#47;</span><br>
+        &nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp<span class="jaune_clair">calc</span><span class="bleu_fonce">(</span><span class="vert">100% - 12px</span><span class="bleu_fonce">)</span><span class="vert"> 100%</span><span class="white">,</span>&nbsp&nbsp&nbsp&nbsp<span class="gris">&#47;&#42; coin inférieur droit &#42;&#47;</span><br>
+        &nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp<span class="vert">0 100%</span>&nbsp&nbsp&nbsp&nbsp<span class="gris">&#47;&#42; coin inférieur gauche &#42;&#47;</span><br>
+        &nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp<span class="violet">)</span><span class=" white">;</span><br><br>
+        &nbsp&nbsp&nbsp&nbsp<span class="paragraphe-margin-left bleu">isolation</span><span class="white">:  </span><span class="orange_fonce">isolate</span><span class="white">;</span>&nbsp&nbsp&nbsp&nbsp<span class="gris">&#47;&#42; Permet de créer un contexte d'isolation pour le clip-path &#42;&#47;</span><br>
+        <span class="paragraphe-margin-left jaune">}</span>
+
+        <p class="paragraphe-margin-left orange">.angle-rectangle::before <span class="jaune">{</span>&nbsp&nbsp&nbsp&nbsp<span class="gris">&#47;&#42; Pseudo-élément pour créer un effet de bordure &#42;&#47;</span></p>
+        &nbsp&nbsp&nbsp&nbsp<span class="paragraphe-margin-left bleu">content</span><span class="white">:  </span><span class="bleu">""</span><span class="white">;</span>&nbsp&nbsp&nbsp&nbsp<span class="gris">&#47;&#42; Nécessaire pour afficher le pseudo-élément &#42;&#47;</span><br>
+        &nbsp&nbsp&nbsp&nbsp<span class="paragraphe-margin-left bleu">position</span><span class="white">:  </span><span class="orange_fonce">absolute</span><span class="white">;</span>&nbsp&nbsp&nbsp&nbsp<span class="gris">&#47;&#42; Positionnement absolu par rapport à l'élément parent &#42;&#47;</span><br>
+        &nbsp&nbsp&nbsp&nbsp<span class="paragraphe-margin-left bleu">inset</span><span class="white">:  </span><span class="vert">1px</span><span class="white">;</span>&nbsp&nbsp&nbsp&nbsp<span class="gris">&#47;&#42; Positionne le pseudo-élément à l'intérieur du conteneur avec un décalage de 1px &#42;&#47;</span><br>
+        &nbsp&nbsp&nbsp&nbsp<span class="paragraphe-margin-left bleu">background-color</span><span class="white">:  </span><span class="orange_fonce">#202122</span><span class="white">;</span>&nbsp&nbsp&nbsp&nbsp<span class="gris">&#47;&#42; Couleur de fond &#42;&#47;</span><br><br>
+        &nbsp&nbsp&nbsp&nbsp<span class="paragraphe-margin-left bleu">clip-path</span><span class="white">:  </span><span class="jaune_clair">polygon</span><span class="violet">(</span>&nbsp&nbsp&nbsp&nbsp<span class="gris">&#47;&#42; Définition des coins avec clip-path &#42;&#47;</span><br>
+        &nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp<span class="vert">12px 0</span><span class="white">,</span>&nbsp&nbsp&nbsp&nbsp<span class="gris">&#47;&#42; coin supérieur gauche &#42;&#47;</span><br>
+        &nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp<span class="vert">100% 0</span><span class="white">,</span>&nbsp&nbsp&nbsp&nbsp<span class="gris">&#47;&#42; coin supérieur droit &#42;&#47;</span><br>
+        &nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp<span class="jaune_clair">calc</span><span class="bleu_fonce">(</span><span class="vert">100% - 12px</span><span class="bleu_fonce">)</span><span class="vert"> 100%</span><span class="white">,</span>&nbsp&nbsp&nbsp&nbsp<span class="gris">&#47;&#42; coin inférieur droit &#42;&#47;</span><br>
+        &nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp<span class="vert">0 100%</span>&nbsp&nbsp&nbsp&nbsp<span class="gris">&#47;&#42; coin inférieur gauche &#42;&#47;</span><br>
+        &nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp<span class="violet">)</span><span class=" white">;</span><br><br>
+        &nbsp&nbsp&nbsp&nbsp<span class="paragraphe-margin-left bleu">z-index</span><span class="white">:  </span><span class="vert">-1</span><span class="white">;</span>&nbsp&nbsp&nbsp&nbsp<span class="gris">&#47;&#42; Place le pseudo-élément derrière le contenu du conteneur &#42;&#47;</span><br>
+        <span class="paragraphe-margin-left jaune">}</span>
+
+        <hr>
+
+        <div class="conteneur_lien_cours">  
+            <p class="angle-rectangle-sans-bordure angle-rectangle-sans-a">Modifier les extrémités d'un rectangle sans bordure</p>
+        </div>
+
+        <p class="paragraphe-margin-left paragraphe-margin-top white">En HTML :</p>
+        <p class="paragraphe-margin-left white"><span class="gris"><strong>&lt;</strong></span><span class="balise">p </span><span class="bleu">class</span><span class="gris">=</span><span class="bleu">"angle-rectangle"</span><span class="gris"><strong>&gt;</strong></span>Modifier les extrémités d'un rectangle sans bordure<span class="gris"><strong>&lt;/</strong></span><span class="balise">p</span><span class="gris"><strong>&gt;</strong></span></p>
+        
+        <p class="paragraphe-margin-left paragraphe-margin-top white">En CSS :</p>
+        <p class="paragraphe-margin-left orange">.angle-rectangle-sans-bordure <span class="jaune">{</span></p>
+        &nbsp&nbsp&nbsp&nbsp<span class="paragraphe-margin-left bleu">background-color</span><span class="white">:  </span><span class="orange_fonce">#202122</span><span class="white">;</span>&nbsp&nbsp&nbsp&nbsp<span class="gris">&#47;&#42; Couleur de fond &#42;&#47;</span><br>
+        &nbsp&nbsp&nbsp&nbsp<span class="paragraphe-margin-left bleu">color</span><span class="white">:  </span><span class="orange_fonce">white</span><span class="white">;</span></span>&nbsp&nbsp&nbsp&nbsp<span class="gris">&#47;&#42; Couleur du texte en blanc &#42;&#47;</span><br>
+        &nbsp&nbsp&nbsp&nbsp<span class="paragraphe-margin-left bleu">padding</span><span class="white">:  </span><span class="vert">10px 20px 10px 20px</span><span class="white">;</span>&nbsp&nbsp&nbsp&nbsp<span class="gris">&#47;&#42;  Ajoute un peu d'espace à l'intérieur du conteneur &#42;&#47;</span><br><br>
+        &nbsp&nbsp&nbsp&nbsp<span class="paragraphe-margin-left bleu">clip-path</span><span class="white">:  </span><span class="jaune_clair">polygon</span><span class="violet">(</span>&nbsp&nbsp&nbsp&nbsp<span class="gris">&#47;&#42; Définition des coins avec clip-path &#42;&#47;</span><br>
+        &nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp<span class="vert">12px 0</span><span class="white">,</span>&nbsp&nbsp&nbsp&nbsp<span class="gris">&#47;&#42; coin supérieur gauche &#42;&#47;</span><br>
+        &nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp<span class="vert">100% 0</span><span class="white">,</span>&nbsp&nbsp&nbsp&nbsp<span class="gris">&#47;&#42; coin supérieur droit &#42;&#47;</span><br>
+        &nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp<span class="jaune_clair">calc</span><span class="bleu_fonce">(</span><span class="vert">100% - 12px</span><span class="bleu_fonce">)</span><span class="vert"> 100%</span><span class="white">,</span>&nbsp&nbsp&nbsp&nbsp<span class="gris">&#47;&#42; coin inférieur droit &#42;&#47;</span><br>
+        &nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp<span class="vert">0 100%</span>&nbsp&nbsp&nbsp&nbsp<span class="gris">&#47;&#42; coin inférieur gauche &#42;&#47;</span><br>
+        &nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp<span class="violet">)</span><span class=" white">;</span><br>
+        <span class="paragraphe-margin-left jaune">}</span>
+
+    </main>
+            
+</body>
+</html>
+        
+
